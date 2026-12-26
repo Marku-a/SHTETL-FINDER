@@ -8,7 +8,7 @@ Whoever wrote a draft no longer sees its mistakes. Use a separate thread, or the
 
 ## A draft
 1. **Images.** Each shows the document its caption names. Each frame sits on the right words. Names, dates, ages and numbers match the image, read afresh.
-2. **Levels.** Nothing marked proven rests on an index, database or family story alone. No link is stronger than the one it depends on.
+2. **Levels.** Nothing marked proven rests on an index, database, tree, family book or family story alone. No link is stronger than the one it depends on.
 3. **Consistency.** The same person, date and address appear the same way in the tree, text, tables and inside pictures. Ages and dates add up.
 4. **Sources.** Every claim has one. Links open. Doubts and conflicts are stated.
 5. **People.** No details of living relatives, identity numbers or private addresses.

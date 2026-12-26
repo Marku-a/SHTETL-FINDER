@@ -10,10 +10,11 @@ import unittest
 from pathlib import Path
 
 SK = Path(__file__).resolve().parent.parent / "plugins/shtetl-finder/skills"
-for d in ("research", "gravestone", "booklet", "read-document"):
+for d in ("research", "gravestone", "booklet", "read-document", "family-knowledge"):
     sys.path.insert(0, str(SK / d / "scripts"))
 import build_booklet as bb  # noqa: E402
 import dates  # noqa: E402
+import gedcom  # noqa: E402
 import mark_document  # noqa: E402
 import names  # noqa: E402
 import stone  # noqa: E402
@@ -190,6 +191,163 @@ class Booklet(unittest.TestCase):
         s = SK / "booklet/scripts/build_booklet.py"
         r = subprocess.run([sys.executable, s, self.d / "b.json", self.d / "o.html"], capture_output=True)
         self.assertEqual(r.returncode, 0, r.stderr)
+
+
+GED = """0 HEAD
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Hersz /Rozen/
+2 NICK Herszel
+1 NAME הרש /רוזן/
+1 SEX M
+1 BIRT
+2 DATE ABT 1834
+2 PLAC Lublin
+1 DEAT Y
+0 @I2@ INDI
+1 NAME Rywka /Błumsztajn/
+1 SEX F
+1 BIRT
+2 DATE 1837
+1 DEAT
+2 DATE 1870
+0 @I3@ INDI
+1 NAME Abram /Rozen/
+1 BIRT
+2 DATE 3 MAY 1878
+2 SOUR @S1@
+3 PAGE no. 55
+1 DEAT
+2 DATE 1950
+1 NOTE Moved to Hai
+2 CONC fa.
+2 CONT Mail a@@b
+0 @I4@ INDI
+1 NAME Dana /Rozen/
+1 BIRT
+2 DATE 7 JUL 1988
+2 PLAC Secretville
+0 @I5@ INDI
+1 NAME Mendel /Rozen/
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 MARR
+2 DATE 1860
+0 @F2@ FAM
+1 HUSB @I3@
+1 CHIL @I4@
+0 @F3@ FAM
+1 HUSB @I5@
+1 CHIL @I1@
+0 @S1@ SOUR
+1 TITL Lublin births 1878
+0 TRLR
+"""
+
+
+class Gedcom(unittest.TestCase):
+    def setUp(self):
+        records, bad = gedcom.parse(GED)
+        self.assertEqual(bad, 0)
+        self.t = gedcom.Tree(records, today=2026)
+
+    def test_people(self):
+        self.assertEqual(self.t.find("blumsztajn"), ["@I2@"])
+        self.assertEqual(self.t.find("רוזן"), ["@I1@"])
+        text = self.t.person("@I3@")
+        for part in ("Lublin births 1878, no. 55", "Moved to Haifa.\nMail a@b", "Parent: I1", "Child: I4"):
+            self.assertIn(part, text)
+        up = self.t.ancestors("@I4@")
+        self.assertIn("Generation 3\n  I5", up)
+
+    def test_living(self):
+        self.assertEqual([i for i in self.t.people if self.t.living(i)], ["@I4@"])  # I5: from his son's age
+        for text in (self.t.person("@I4@"), self.t.person("@I3@"), self.t.ancestors("@I4@"), self.t.summary()):
+            self.assertNotIn("1988", text)
+            self.assertNotIn("Secretville", text)
+        self.assertIn("1988", self.t.person("@I4@", True))
+
+    def test_problems(self):
+        out = "\n".join(self.t.problems())
+        self.assertIn("after parent I2", out)  # born 1878, mother died 1870
+        self.assertNotIn("I1", out.replace("parent I1", ""))
+
+    def test_years(self):
+        for text, want in (("BET 1830 AND 1835", (1830, 1835, True)), ("ABT 1834", (1834, 1834, False)),
+                           ("@#DJULIAN@ 3 MAY 1890", (1890, 1890, True)), ("HEBREW 25 IYR 5650", (1890, 1890, False)),
+                           ("12 MAR", None), ("", None)):
+            self.assertEqual(gedcom.years(text), want, text)
+
+    def test_loop(self):
+        records, _ = gedcom.parse("0 @A@ INDI\n1 DEAT Y\n0 @B@ INDI\n1 DEAT Y\n0 @F@ FAM\n1 HUSB @A@\n1 CHIL @B@\n"
+                                  "0 @G@ FAM\n1 HUSB @B@\n1 CHIL @A@\n")
+        t = gedcom.Tree(records, today=2026)
+        self.assertEqual(sum("own ancestor" in x for x in t.problems()), 2)
+        t.ancestors("@A@")
+
+    def test_no_leaks(self):
+        """Nothing that is not a real sign of death may show the details of a person."""
+        for death in ("1 DEAT", "1 DEAT\n2 DATE\n2 PLAC", "1 DEAT\n2 DATE Living", "1 BURI", "1 DEAT N"):
+            t = gedcom.Tree(gedcom.parse("0 @A@ INDI\n1 BIRT\n2 DATE 1980\n" + death)[0], today=2026)
+            self.assertTrue(t.living("@A@"), death)
+        for date in ("AFT 1910", "FROM 1910", "(certificate no. 345)", "(no. 1845"):
+            t = gedcom.Tree(gedcom.parse(f"0 @A@ INDI\n1 BIRT\n2 DATE {date}\n2 PLAC Haifa")[0], today=2026)
+            self.assertNotIn("Haifa", t.person("@A@") + t.summary(), date)
+        t = gedcom.Tree(gedcom.parse("0 @M@ INDI\n1 SEX F\n1 BIRT\n2 DATE 1960\n0 @C@ INDI\n1 BIRT\n2 DATE 1965\n"
+                                     "1 DEAT Y\n0 @F@ FAM\n1 WIFE @M@\n1 CHIL @C@")[0], today=2026)
+        self.assertEqual(t.problems(), [])
+
+    def test_adopted(self):
+        text = ("0 @M@ INDI\n1 SEX F\n1 BIRT\n2 DATE 1840\n0 @C@ INDI\n1 BIRT\n2 DATE 1900\n1 FAMC @F@\n{}"
+                "0 @F@ FAM\n1 WIFE @M@\n1 CHIL @C@\n{}")
+        for a, b, n in (("", "", 1), ("2 PEDI adopted\n", "", 0), ("", "2 _MREL Adopted\n", 0), ("", "2 _FREL Step", 1)):
+            self.assertEqual(len(gedcom.Tree(gedcom.parse(text.format(a, b))[0], today=2026).problems()), n, (a, b))
+
+    def test_speed(self):
+        """Cousin marriages: every pair in a generation are parents of the next one."""
+        text = "".join(f"0 @P{g}_{k}@ INDI\n1 NAME A /B/\n" for g in range(60) for k in range(4))
+        text += "".join(f"0 @F{g}_{k}@ FAM\n1 HUSB @P{g}_{k}@\n1 WIFE @P{g}_{k + 1}@\n"
+                        + "".join(f"1 CHIL @P{g + 1}_{c}@\n" for c in range(4)) for g in range(59) for k in (0, 2))
+        start = dt.datetime.now()
+        t = gedcom.Tree(gedcom.parse(text)[0], today=2026)
+        t.summary(), t.problems(), t.ancestors("@P59_0@")
+        self.assertLess((dt.datetime.now() - start).total_seconds(), 5)
+
+    def test_encodings(self):
+        for raw, enc, want in (
+                (GED.encode("utf-16"), None, "utf-16"), (GED.encode("utf-8-sig"), None, "utf-8"),
+                (b"0 HEAD\n1 CHAR ANSEL\n0 @I@ INDI\n1 NAME \xb1\xe2o\xf1a", None, "ansel"),
+                ("0 HEAD\n1 NAME רוזן".encode("cp1255"), "cp1255", "cp1255"),
+                ("0 HEAD\n1 CHAR WINDOWS-1255\n0 @I@ INDI\n1 NAME רוזן".encode("cp1255"), None, "cp1255")):
+            text, got = gedcom.decode(raw, enc)
+            self.assertEqual(got, want)
+            self.assertIn({"ansel": "łóą", "cp1255": "רוזן"}.get(want, "Błumsztajn"), text)
+
+    def test_cli(self):
+        with tempfile.TemporaryDirectory() as d:
+            import zipfile
+            with zipfile.ZipFile(f"{d}/t.zip", "w") as z:
+                z.writestr("tree.ged", GED)
+            (Path(d) / "bad.ged").write_text("hello")
+            raw = bytearray(Path(f"{d}/t.zip").read_bytes())
+            raw[60:90] = bytes(30)
+            Path(f"{d}/broken.zip").write_bytes(raw)
+            s = SK / "family-knowledge/scripts/gedcom.py"
+
+            def run(*a):
+                return subprocess.run([sys.executable, s, *a], capture_output=True, text=True, encoding="utf-8")
+            r = run(f"{d}/t.zip")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn("People: 5", r.stdout)
+            self.assertIn("I3", run(f"{d}/t.zip", "--find", "abram").stdout)
+            for a in ((f"{d}/bad.ged",), (f"{d}/none.ged",), (f"{d}/broken.zip",), (f"{d}/t.zip", "--person", "X9")):
+                r = run(*a)
+                self.assertNotEqual(r.returncode, 0)
+                self.assertNotIn("Traceback", r.stderr)
 
 
 class Mark(unittest.TestCase):

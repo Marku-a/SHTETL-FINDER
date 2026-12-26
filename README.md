@@ -10,12 +10,13 @@
 
 Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad.
 
-You add the plugin and it asks you about your family: names, places, what you already have at home. Then Claude searches archives and databases, compares what it finds, tells you what is proven and what is only a hypothesis, and can build a family booklet in which every document is shown, translated and explained.
+You add the plugin and it asks you about your family: names, places, what you already have at home. If someone in the family has already done research, you can bring in all of it, and it becomes your family's knowledge base: sorted, with its source, and with conflicts marked. It stays in your own project. Then Claude searches archives and databases, compares what it finds, tells you what is proven and what is only a hypothesis, and can build a family booklet in which every document is shown, translated and explained.
 
 ### What it does
 | Skill | What for |
 |---|---|
 | `start` | Interview, research files, first plan |
+| `family-knowledge` | Bringing in what the family already has: trees (GEDCOM), books, earlier research, letters, photos, stories |
 | `research` | Finding the town, searching archives, cross-checking spellings, addresses, wives and fathers, and telling namesakes apart |
 | `read-document` | Reading and translating old records, with red frames on the important parts |
 | `gravestone` | Hebrew stones: worn letters, dates, and names hidden in acrostics |
@@ -62,12 +63,13 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 
 חקר שורשים עם קלוד, למשפחות שמקורן בפולין, בעיקר משפחות יהודיות, ושעברו לישראל או לחו"ל.
 
-מוסיפים את הפלאגין, והוא שואל אתכם על המשפחה: שמות, מקומות, ומה כבר יש בבית. אחר כך קלוד מחפש בארכיונים ובמאגרים, משווה בין הממצאים, אומר מה מוכח ומה רק השערה, ויכול לבנות ספרון משפחתי שבו כל מסמך מוצג, מתורגם ומוסבר.
+מוסיפים את הפלאגין, והוא שואל אתכם על המשפחה: שמות, מקומות, ומה כבר יש בבית. אם מישהו במשפחה כבר חקר, אפשר להכניס את כל החומר, והוא הופך למאגר הידע של המשפחה: מסודר, עם המקור של כל פרט ועם סימון של סתירות. המאגר נשאר בפרויקט שלכם. אחר כך קלוד מחפש בארכיונים ובמאגרים, משווה בין הממצאים, אומר מה מוכח ומה רק השערה, ויכול לבנות ספרון משפחתי שבו כל מסמך מוצג, מתורגם ומוסבר.
 
 ### מה יש בו
 | יכולת | בשביל מה |
 |---|---|
 | `start` | שאלות על המשפחה, קובצי מחקר ותוכנית ראשונה |
+| `family-knowledge` | קליטה של מה שכבר יש למשפחה: עצי משפחה (GEDCOM), ספרים, מחקרים קודמים, מכתבים, תמונות וסיפורים |
 | `research` | מציאת העיירה, חיפוש בארכיונים, הצלבה בין איותים, כתובות, נשים ואבות, והבחנה בין אנשים עם אותו שם |
 | `read-document` | קריאה ותרגום של מסמכים ישנים, עם מסגרות אדומות על החלקים החשובים |
 | `gravestone` | מצבות בעברית: אותיות שחוקות, תאריכים ושמות שמוסתרים באקרוסטיכון |

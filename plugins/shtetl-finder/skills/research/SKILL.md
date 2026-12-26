@@ -4,7 +4,7 @@ description: Searches archives, indexes, newspapers, directories and cemetery da
 ---
 # Research a family
 
-Read `family.md`, `research-log.md` and `decisions.md` first if they exist, so that you never repeat a search or reopen a closed topic. If there are none, use the `start` skill.
+Read `family.md`, `known-material.md`, `research-log.md` and `decisions.md` first if they exist, so that you never repeat a search or reopen a closed topic. If the user mentions a tree, a book or earlier research that is not in them yet, bring it in with the `family-knowledge` skill. If there are none, use the `start` skill.
 
 Read the region guide that fits, and only what the question needs:
 - The origin, Poland: [references/regions/poland-jewish.md](references/regions/poland-jewish.md)
@@ -15,7 +15,7 @@ Read the region guide that fits, and only what the question needs:
 
 ## Rules that do not bend
 1. **Never invent.** No name, date, place or source that you did not see. "I could not read this" is a good answer.
-2. **Separate the levels**: proven, strong hypothesis, hypothesis, family testimony. An index or database entry alone is never "proven": indexers misread names. Open the document.
+2. **Separate the levels**: proven, strong hypothesis, hypothesis, family testimony. An index, a database entry or someone's tree alone is never "proven": indexers misread names, and trees copy mistakes. Open the document.
 3. **Same name is not same person.** Tie a record to the family by at least two independent details, such as parents, maiden name, age, address, trade or a signature. Always write down what speaks against the match and who else it could be.
 4. **Not found is not proof of absence.** Say exactly what was covered and what was not.
 5. **Respect every site.** Never get around a CAPTCHA, a "verify you are human" page, a block, a daily limit, a paywall or blurred fields. The user signs in, ticks human checks and accepts terms personally. Read a site's terms before copying or publishing from it.
