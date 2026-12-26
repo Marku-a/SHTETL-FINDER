@@ -14,13 +14,13 @@
 
 | קובץ | מה משנים |
 |---|---|
-| `.claude-plugin/plugin.json` | השם והתיאור, כדי שלא יתבלבלו עם הפלאגין הזה |
-| `skills/research/references/regions/poland-jewish.md` | להחליף במדריך למקום החדש |
-| `skills/research/references/finding-the-town.md` | מאגרים של מקומות ושמות של מקומות |
-| `skills/research/references/names-and-dates.md` | אלפביתים, שמות ולוחות שנה |
-| `skills/research/scripts/names.py` | הטבלה `GROUPS`, שבה חילופי האיות |
-| `skills/gravestone/` | הכתב, ראשי התיבות והמנהגים |
-| `skills/start/SKILL.md` ו-`skills/research/SKILL.md` | הקישורים למדריכים והתיאורים שבראש הקובץ |
+| <code dir="ltr">.claude-plugin/plugin.json</code> | השם והתיאור, כדי שלא יתבלבלו עם הפלאגין הזה |
+| <code dir="ltr">skills/research/references/regions/poland-jewish.md</code> | להחליף במדריך למקום החדש |
+| <code dir="ltr">skills/research/references/finding-the-town.md</code> | מאגרים של מקומות ושמות של מקומות |
+| <code dir="ltr">skills/research/references/names-and-dates.md</code> | אלפביתים, שמות ולוחות שנה |
+| <code dir="ltr">skills/research/scripts/names.py</code> | הטבלה <code dir="ltr">GROUPS</code>, שבה חילופי האיות |
+| <code dir="ltr">skills/gravestone/</code> | הכתב, ראשי התיבות והמנהגים |
+| <code dir="ltr">skills/start/SKILL.md</code> ו-<code dir="ltr">skills/research/SKILL.md</code> | הקישורים למדריכים והתיאורים שבראש הקובץ |
 
 אף פעם לא מכניסים לפלאגין פרטים של המשפחה שלכם. המקום שלהם הוא בפרויקט שלכם.
 
