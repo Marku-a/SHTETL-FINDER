@@ -1,4 +1,5 @@
 """Run with: python3 -m unittest discover -s tests"""
+import copy
 import datetime as dt
 import json
 import re
