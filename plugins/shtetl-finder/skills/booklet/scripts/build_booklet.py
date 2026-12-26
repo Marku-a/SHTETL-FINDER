@@ -8,13 +8,14 @@ import sys
 from pathlib import Path
 
 LEVELS = ("proven", "strong", "hypothesis", "family")
-BASES = ("document", "index", "testimony")
+BASES = ("document", "index", "published", "testimony")
 TYPES = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
 LOGO = Path(__file__).resolve().parent.parent / "assets" / "logo.png"
 RTL = ("he", "ar", "yi", "fa", "ur")
 LABELS = {
     "en": {"lang_name": "English", "proven": "Proven", "strong": "Strong hypothesis", "hypothesis": "Hypothesis",
-           "family": "Family testimony", "index": "index only", "draft": "DRAFT, not approved",
+           "family": "Family testimony", "index": "index only", "published": "published source, not a document",
+           "shown": "The document is shown above", "draft": "DRAFT, not approved",
            "updated": "Last updated", "contents": "Contents", "tree": "Family tree",
            "generation": "Generation", "child_of": "Child of", "spouse": "Married to", "source": "Source",
            "original": "In the document", "translation": "Translation", "why": "Why it matters",
@@ -24,7 +25,8 @@ LABELS = {
            "hypothesis_x": "It fits, and so could something else.",
            "family_x": "Told by relatives, not found in a document."},
     "he": {"lang_name": "עברית", "proven": "מוכח", "strong": "השערה חזקה", "hypothesis": "השערה",
-           "family": "עדות משפחתית", "index": "אינדקס בלבד", "draft": "טיוטה, עוד לא אושרה",
+           "family": "עדות משפחתית", "index": "אינדקס בלבד", "published": "מתוך פרסום, לא ממסמך",
+           "shown": "המסמך מוצג למעלה", "draft": "טיוטה, עוד לא אושרה",
            "updated": "עודכן לאחרונה", "contents": "תוכן העניינים", "tree": "עץ המשפחה",
            "generation": "דור", "child_of": "ההורים:", "spouse": "בן/בת זוג:", "source": "מקור",
            "original": "במסמך", "translation": "תרגום", "why": "למה זה חשוב",
@@ -283,6 +285,7 @@ def view(data, base, lab, pre="", button="", seen=None):
         o.append(f'<p class="muted">{esc(lab["updated"])}: {esc(data["updated"])}</p>')
     o.append("</header>")
     people, chapters = data.get("people", []), data.get("chapters", [])
+    shown, count = {}, 0  # each image appears once; later claims link to it
     if people:
         o.append(f'<section id="{pre}tree"><h2>{esc(lab["tree"])}</h2>')
         names = {p["id"]: p.get("name", p["id"]) for p in people}
@@ -314,11 +317,17 @@ def view(data, base, lab, pre="", button="", seen=None):
         intro = c.get("intro") or []
         o += [f"<p>{esc(t)}</p>" for t in ([intro] if isinstance(intro, str) else intro)]
         for it in c.get("items", []):
-            extra = f' <span class="muted">({esc(lab["index"])})</span>' if it["basis"] == "index" else ""
-            o.append(f'<div class="item"><p>{esc(it["claim"])} {tag(it["level"])}{extra}</p>')
+            extra = f' <span class="muted">({esc(lab[it["basis"]])})</span>' if it["basis"] in ("index", "published") else ""
+            count += 1
+            o.append(f'<div class="item" id="{pre}i{count}"><p>{esc(it["claim"])} {tag(it["level"])}{extra}</p>')
             for im in images_of(it):
                 f = base / im
                 key = str(f.resolve())
+                if key in shown:
+                    if shown[key] != count:
+                        o.append(f'<p class="muted"><a href="#{pre}i{shown[key]}">{esc(lab["shown"])}</a></p>')
+                    continue
+                shown[key] = count
                 alt = esc(it.get("alt", it["claim"]))
                 if seen is not None and key in seen:
                     o.append(f'<img alt="{alt}" data-same="{seen[key]}">')

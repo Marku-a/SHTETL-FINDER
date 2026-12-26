@@ -5,7 +5,7 @@ description: Builds or updates a family history booklet as a single web page, wi
 # Build the family booklet
 
 ## What makes it trustworthy
-- Every document is **shown**, framed, translated and explained. A fact without a document is allowed only if it is labelled: index only, or family testimony.
+- Every document is **shown**, framed, translated and explained. A fact without a document is allowed only if it is labelled: index only, published source, or family testimony. What comes from an encyclopedia, a book or an online tree is a published source, not an index.
 - Every claim carries its level.
 - Conflicts and open questions have their own place. Nobody has to guess what is missing.
 - Living people stay out, unless they agreed.

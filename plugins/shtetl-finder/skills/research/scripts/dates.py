@@ -5,6 +5,7 @@ import datetime as dt
 
 MONTHS = ["nisan", "iyar", "sivan", "tammuz", "av", "elul", "tishrei",
           "cheshvan", "kislev", "tevet", "shevat", "adar", "adar2"]
+DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 EPOCH = -1373427  # fixed offset; tests check it against known holiday dates
 
 
@@ -64,6 +65,23 @@ def hebrew(y, month, d):
     return dt.date.fromordinal(_new_year(y) + sum(_month_days(y, k) for k in before) + d - 1)
 
 
+def every(years, months, days, weekday=None):
+    """All the dates that a partly worn Hebrew date can be; combinations that never existed are left out."""
+    out = []
+    for y in years:
+        for m in months:
+            for d in days:
+                try:
+                    g = hebrew(y, m, d)
+                except ValueError:
+                    if m.lower() not in MONTHS + ["adar1", "heshvan", "marcheshvan"] or not 4000 <= y <= 6999:
+                        raise
+                    continue
+                if weekday in (None, DAYS[g.weekday()]):
+                    out.append((y, m, d, g))
+    return out
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     s = p.add_subparsers(dest="kind", required=True)
@@ -73,10 +91,22 @@ if __name__ == "__main__":
     h.add_argument("year", type=int)
     h.add_argument("month", help=", ".join(MONTHS))
     h.add_argument("day", type=int)
+    w = s.add_parser("list", help="every date that a partly worn Hebrew date can be")
+    w.add_argument("--year", required=True, help="one or more, such as 5654,5655")
+    w.add_argument("--month", required=True, help="one or more, such as sivan,tammuz")
+    w.add_argument("--day", required=True, help="one or more, such as 16,17")
+    w.add_argument("--weekday", choices=DAYS, help="if the stone names it")
     a = p.parse_args()
     try:
         if a.kind == "julian":
             print(julian(a.date).isoformat(), "Gregorian")
+        elif a.kind == "list":
+            found = every([int(x) for x in a.year.split(",")], [x.strip() for x in a.month.split(",")],
+                          [int(x) for x in a.day.split(",")], a.weekday)
+            for y, m, d, g in found:
+                print(f"{d} {m} {y} = {g.isoformat()} ({DAYS[g.weekday()]}), from the sunset before")
+            if not found:
+                print("No such date. One of the letters is probably read wrongly.")
         else:
             g = hebrew(a.year, a.month, a.day)
             if a.month.lower() == "adar" and is_leap(a.year):

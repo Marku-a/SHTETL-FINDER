@@ -123,10 +123,11 @@ class Booklet(unittest.TestCase):
         self.assertFalse(any("living" in x for x in bb.check(self.data, self.d, True)))
 
     def test_document_needs_image(self):
+        Image.new("RGB", (80, 60), "white").save(self.d / "b.jpg")
         it = self.data["chapters"][0]["items"][0]
         it.update(level="strong", image=None)
         self.assertTrue(any("image" in x for x in bb.check(self.data, self.d, False)))
-        it["image"] = ["a.jpg", "a.jpg"]
+        it["image"] = ["a.jpg", "b.jpg"]
         self.assertEqual(bb.check(self.data, self.d, False), [])
         self.assertEqual(bb.build(self.data, self.d, bb.LABELS["en"]).count("base64,"), 2)
 
@@ -161,6 +162,16 @@ class Booklet(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         other["chapters"][0]["items"][0]["level"] = "strong"
         self.assertTrue(any("level" in x for x in bb.compare(self.data, other)))
+
+    def test_repeated_image(self):
+        items = self.data["chapters"][0]["items"]
+        items.append({**items[0], "claim": "again"})
+        items.append({"claim": "book", "level": "hypothesis", "basis": "published", "source": "Encyclopedia"})
+        self.assertEqual(bb.check(self.data, self.d, False), [])
+        page = bb.build(self.data, self.d, bb.LABELS["he"])
+        self.assertEqual(page.count("base64,"), 1)
+        self.assertIn('href="#i1"', page)
+        self.assertIn(bb.LABELS["he"]["published"], page)
 
     def test_compare_defaults(self):
         a, b = copy.deepcopy(self.data), copy.deepcopy(self.data)
@@ -348,6 +359,27 @@ class Gedcom(unittest.TestCase):
                 r = run(*a)
                 self.assertNotEqual(r.returncode, 0)
                 self.assertNotIn("Traceback", r.stderr)
+
+
+class Worn(unittest.TestCase):
+    def test_options(self):
+        self.assertEqual(sorted(stone.options("day", "י?")), list(range(11, 20)))
+        self.assertEqual(stone.options("day", "ט?"), [15, 16])
+        self.assertEqual(stone.options("day", 'י"ז'), [17])
+        self.assertEqual(stone.options("year", "תרנ?"), list(range(651, 660)))
+        self.assertEqual(stone.options("year", 'התרנ"ד'), [654])
+        self.assertIn(698, stone.options("year", "תרח?"))  # 5698 was often written with the last letters swapped
+        self.assertRaises(ValueError, stone.options, "day", "abc")
+        for n in range(1, 1000):
+            self.assertEqual(sum(stone.VALUES[c] for c in stone.spell(n)), n)
+
+    def test_every_date(self):
+        got = dates.every([5654, 5655], ["sivan"], [16, 17])
+        self.assertIn((5654, "sivan", 17, dt.date(1894, 6, 21)), got)
+        self.assertEqual(len(got), 4)
+        self.assertEqual([x[:3] for x in dates.every([5654, 5655], ["sivan"], [16, 17], "thu")], [(5654, "sivan", 17)])
+        self.assertEqual(dates.every([5654], ["iyar"], [30]), [])
+        self.assertRaises(ValueError, dates.every, [5654], ["may"], [1])
 
 
 class Mark(unittest.TestCase):

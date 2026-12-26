@@ -16,6 +16,8 @@ Write each line exactly, right to left, in a text file, one stone line per text 
 - `?` for one letter you cannot read (not a guess)
 - `/` between the two halves of a line, if the poem is built in halves or columns
 
+**Read the letters, not the verse you remember.** Stones often change a verse to fit the person or the rhyme, or by the carver's mistake. A familiar phrase is where misreadings happen. For each such word, look at the enlarged photo and check the number of letters and the shape of the last one (ם, ה, ך, ן and ת differ clearly). Write what is carved. Then note separately how the usual wording differs.
+
 Read it twice, some time apart, before comparing it with the database's version. If the two differ, show both. Keep "read on the stone" apart from "according to the database".
 
 Common parts: פ"נ or פ"ט (here lies), ב"ר or בר (son of), בת (daughter of), ז"ל (of blessed memory), הלוי (Levite), הכהן (Kohen), נפטר/ה or נפ' (died), תנצב"ה (closing blessing). Symbols: raised hands for a Kohen, a jug for a Levite, candles for a woman, books for a scholar, a broken tree or candle for a life cut short.
@@ -24,6 +26,13 @@ Common parts: פ"נ or פ"ט (here lies), ב"ר or בר (son of), בת (daughter
 Hebrew letters give the year, usually without the thousands: תר"ן is 650, which is 5650.
 `python3 "${CLAUDE_PLUGIN_ROOT}/skills/gravestone/scripts/stone.py" year "תר\"ן"`
 Convert the full date with `python3 "${CLAUDE_PLUGIN_ROOT}/skills/research/scripts/dates.py" hebrew 5650 Iyar 25`. The Hebrew day begins at the sunset before.
+
+**A worn letter in the date is not the end.** Work through the possibilities:
+1. Put `?` for every letter you are not sure of, also one that merely looks like another (ו ז י ן, ה ח ת, ד ר, ב כ). List what it can be: `stone.py options day "י?"`, or `options year "תרנ?"`. Strike out only what the photo rules out. A whole letter may also be gone, most often a thin י before a clear letter: a day that looks like ז can be יז or כז. Unless the photo shows smooth, undamaged stone there, run `options day "?ז"` too and keep those days in the list.
+2. Convert all that remain at once: `dates.py list --year 5654,5655 --month sivan --day 16,17`. If the stone names the weekday, add `--weekday thu`; it often leaves one date.
+3. Compare with every other source: the cemetery database, a death record, a tree, an obituary. Say which reading each one supports.
+
+A match with another source makes that reading a strong hypothesis, not proof, and the source must not itself come from this stone. The shape of one worn letter, by itself, makes a hypothesis and no more. Open your answer with the short list, not with a single date, and never leave out a reading that another source supports.
 
 ## 4. Look for hidden names
 Verses on Ashkenazi stones often carry the name of the person. Check, in this order:

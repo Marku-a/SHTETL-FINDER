@@ -31,15 +31,28 @@ A marriage record is often the best find: it can name both sets of parents, ages
 ## Cross-check: the heart of the work
 Most answers are not written in any one document. They appear when several are laid side by side. Read [references/cross-checking.md](references/cross-checking.md) before you match people across records, join two spellings of a surname, or decide between namesakes.
 
+## Can you reach the sites?
+A web search is not a search of an archive. Archives and indexes keep their records behind their own search forms. So before the first search, try to open the sites that the question needs, three to five of them, and sort them:
+
+| What happens | What it means | What to tell the user |
+|---|---|---|
+| The page opens | Search it | |
+| Refused before reaching the site ("host not allowed", a proxy or network policy error) | The environment blocks it | The exact host names to allow, such as `www.jri-poland.org`. In a Claude project: project settings, Cloud environment, the gear, Network access, add them under Allowed domains. New threads then reach them |
+| The site itself refuses (403, a human check) or needs an account | It does not accept automated visits | Connect Claude in Chrome on their computer, so that you work in their browser. They sign in, pass human checks and accept terms themselves |
+| Neither is possible | | They search themselves: give the link, the exact words for each field, and ask them to paste the results or a screenshot |
+
+Say this **in the same answer in which you found it out**, with all the sites in one list, and go on meanwhile with what does open. Never work around a refusal. A site that did not open was not searched: log it that way and do not present web results as though the archives had been checked.
+
 ## The search loop
 1. **State the question** in one line: "Who were X's parents?"
 2. **Pick the cheapest source that could answer it.** Order: papers at home, then free name indexes, then full-text searches, then a volume's own name index, then a letter to an archive, and reading a whole volume last.
 3. **Test the method on something known.** Search for a record you already have. If the search cannot find it, its "no results" means nothing.
 4. **Search all spellings.** See [references/names-and-dates.md](references/names-and-dates.md).
 5. **Search from the side** when the name fails: mother's maiden name, a sibling, spouse, house number, trade, business partner or witness; or list a whole town or year and scan it. An index can hold the right person under a badly misread surname.
-6. **Open the document** and read it with the `read-document` skill, or `gravestone` for a stone.
-7. **Log it at once**: exact words, filters, dates, number of results, what was not covered.
-8. **Update the files**, including corrections. When a reading turns out wrong, fix it everywhere it appears.
+6. **Follow the footnotes.** An article, biography or encyclopedia page is a lead. Open its notes and references too, not only the text: they often link straight to the record, the grave or the newspaper notice.
+7. **Open the document** and read it with the `read-document` skill, or `gravestone` for a stone.
+8. **Log it at once**: exact words, filters, dates, number of results, what was not covered.
+9. **Update the files**, including corrections. When a reading turns out wrong, fix it everywhere it appears.
 
 Before calling a search finished, check that no result list was cut off after its first page, and that no refused or failed request was counted as "no results". An error page (403, 429) often looks like an empty result. If a site says you are going too fast, stop and wait; slow down afterwards.
 

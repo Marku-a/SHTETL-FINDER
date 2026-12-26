@@ -17,7 +17,7 @@ Number and place, date and hour, the person reporting with age, trade and reside
 |---|---|---|
 | JRI-Poland, jri-poland.org | Main index of Jewish vital records | Free account; the user accepts the terms. Check them before publishing screenshots |
 | JewishGen, jewishgen.org | Databases by country, cemetery registry (JOWBR), family finder, yizkor books | Free account |
-| Geneteka, geneteka.genealodzy.pl | Volunteer index of Polish records, some Jewish | Free |
+| Geneteka, geneteka.genealodzy.pl | Volunteer index of Polish records, some Jewish | Free, no account, opens in an ordinary browser, so it is a good first try. It holds only some Jewish registers (for Warsaw, a few districts). Check the list of what is covered: no results means little outside it |
 | Szukaj w Archiwach, szukajwarchiwach.gov.pl | Polish State Archives catalogue and scans | Free. Search by town and record group rather than by surname |
 | Skanoteka, skanoteka.genealodzy.pl | Register scans, including Warsaw Jewish registers 1826–1865 | Free |
 | FamilySearch, familysearch.org | Register images and indexes | Free account; some images only at its centers |
@@ -25,7 +25,7 @@ Number and place, date and hour, the person reporting with age, trade and reside
 | Polona, polona.pl | National Library: newspapers, directories, address books | Free. Use its full-text search; a catalogue search covers titles only |
 | FBC, fbc.pionier.net.pl, and regional digital libraries | Newspapers, calendars and directories | Free. The scan itself often sits in a regional library |
 | National Library of Israel newspapers (JPress) | Hebrew, Yiddish and Polish-language Jewish press | Free, with rate limits. Search in Yiddish and Hebrew letters |
-| Foundation for Documentation of Jewish Cemeteries, cemetery.jewish.org.pl | Gravestones, among them Okopowa Street in Warsaw | Free. The photos belong to it; ask before publishing |
+| Foundation for Documentation of Jewish Cemeteries, cemetery.jewish.org.pl | Gravestones, among them Okopowa Street in Warsaw | Free. On 26 December 2026 its name search returned "Invalid CSRF token" in every browser, while the pages of single graves (`/id_<number>/info/`) opened. Try the search once. If it still fails, look for the grave page through a web search for the name with the site's address, or in the footnotes of articles, or write to the foundation. The photos belong to it; ask before publishing |
 | Yad Vashem names database, yadvashem.org | Pages of Testimony, written by relatives | Free. Note who submitted the page |
 | Arolsen Archives, arolsen-archives.org | Persecution and displaced persons files | Free search |
 | Virtual Shtetl, sztetl.org.pl | Town history and photos | Free. Check reuse rights |

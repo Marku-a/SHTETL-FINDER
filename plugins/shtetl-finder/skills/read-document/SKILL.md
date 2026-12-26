@@ -12,7 +12,7 @@ Look at the whole page first, then crop and enlarge the part that matters. Work 
 ## 2. Transcribe before translating
 Write what is there, line by line, in the original script and spelling. Mark doubtful letters with `[?]` and missing text with `[...]`. Do not fold in what you expect: if you are looking for a name, first read the letters without it, then compare with how the same clerk writes those letters elsewhere on the page.
 
-Common traps: similar letters in Cyrillic and German handwriting; month names; numbers written as words (trust the words over a digit); grammar endings on names; the page's neighbouring record; a heading that began on the page before.
+Common traps: similar letters in Cyrillic and German handwriting; month names; numbers written as words (trust the words over a digit); grammar endings on names; the page's neighbouring record; a heading that began on the page before; set phrases and quotations that you know by heart, which the document may word differently.
 
 ## 3. Extract the facts
 Type of record, number, place, date of event and date of registration, every person with role, age, trade, residence, parents and maiden names, witnesses, signatures, margin notes, stamps. Check arithmetic: age against birth year, Julian against Gregorian date.

@@ -75,6 +75,38 @@ def total_of(text):
     return sum(VALUES[c] for c in chars)
 
 
+def spell(n):
+    """The usual letters for a number up to 999."""
+    out = ""
+    for v, c in sorted(((v, c) for c, v in VALUES.items()), reverse=True):
+        while n >= v:
+            if n in (15, 16):
+                return out + "ט" + spell(n - 9)
+            out, n = out + c, n - v
+    return out
+
+
+def options(kind, text):
+    """Numbers that a partly worn day or year can be. '?' stands for one letter."""
+    chars = letters(text)
+    if not chars:
+        raise ValueError("write the letters in Hebrew, with ? for each one you are not sure of")
+    if kind == "year" and len(chars) > 3 and chars[0] in "ה?" and chars[1] in "ת?":
+        tries = (chars, chars[1:])
+    else:
+        tries = (chars,)
+    out = []
+    for n in range(1, 31) if kind == "day" else range(400, 800):
+        forms = {spell(n)}
+        if n % 100 in (15, 16):
+            forms.add(spell(n - n % 100) + "י" + spell(n % 10))
+        # the order of the letters is sometimes changed to avoid or make a word
+        forms |= {f[:-2] + f[-1] + f[-2] for f in forms if kind == "year" and len(f) > 2}
+        if any(len(f) == len(t) and all(a in ("?", b) for a, b in zip(t, f)) for f in forms for t in tries):
+            out.append(n)
+    return out
+
+
 def year(text):
     chars = letters(text)
     if not chars or "?" in chars:
@@ -98,10 +130,20 @@ if __name__ == "__main__":
     y.add_argument("letters")
     m = s.add_parser("sum", help="add up the marked letters of a chronogram")
     m.add_argument("letters")
+    w = s.add_parser("options", help="what a partly worn day or year can be")
+    w.add_argument("kind", choices=("day", "year"))
+    w.add_argument("letters", help="? for each letter you are not sure of")
     o = p.parse_args()
     if o.cmd == "acrostic":
         with open(o.file, encoding="utf-8") as f:
             print(acrostic(f.read().splitlines(), [n for n in o.names.split(",") if n.strip()]))
+    elif o.cmd == "options":
+        try:
+            found = options(o.kind, o.letters)
+        except ValueError as e:
+            p.error(str(e))
+        print(", ".join(f"{spell(n)} = {n if o.kind == 'day' else 5000 + n}" for n in found)
+              or "Nothing fits. Check the letters that you marked as clear.")
     else:
         try:
             if o.cmd == "sum":
