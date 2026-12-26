@@ -1,5 +1,7 @@
 # Adapting this plugin to another origin
 
+[עברית](ADAPTING.he.md)
+
 Shtetl Finder is built for families from Poland. If yours came from somewhere else, copy it and let Claude adapt it. The method (evidence levels, cross-checking, reading documents, letters, booklet, checks) stays as it is. What changes is the list of archives and the naming customs.
 
 Copy the folder, open it with Claude, and say:

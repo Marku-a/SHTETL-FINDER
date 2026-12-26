@@ -1,10 +1,36 @@
 <p align="center"><img src="plugins/shtetl-finder/.claude-plugin/icon.png" alt="Shtetl Finder logo" width="160"></p>
 
-# Shtetl Finder
+<h1 align="center">Shtetl Finder · שטעטל פיינדר</h1>
+
+<h3 align="center"><a href="README.he.md">להסבר המלא בעברית</a> &nbsp;|&nbsp; <a href="#in-english">English</a></h3>
+
+<div dir="rtl">
+
+## בעברית
+
+**חקר שורשים עם קלוד, למשפחות שמקורן בפולין ושעברו לישראל או לחו"ל.**
+
+מוסיפים את הפלאגין, והוא שואל אתכם על המשפחה: שמות, מקומות, ומה כבר יש בבית. אחר כך קלוד מחפש בארכיונים ובמאגרים, משווה בין הממצאים ואומר מה מוכח ומה רק השערה. בסוף הוא יכול לבנות ספרון משפחתי שבו כל מסמך מוצג, מתורגם ומוסבר.
+
+<img src="plugins/shtetl-finder/images/how-it-works-he.jpg" alt="שטעטל פיינדר בשישה צעדים: 1. שואל מי המשפחה, מאיפה באה ומה יש בבית. 2. מחפש בארכיונים בפולין, בישראל ובעולם. 3. קורא מסמכים ישנים ומצבות. 4. מצליב שמות, איותים, כתובות וקרובים. 5. בודק מה מוכח ומה רק השערה. 6. בונה ספרון משפחתי עם כל המסמכים." width="480">
+
+**איך מתקינים**
+
+1. מורידים את הקובץ [shtetl-finder.zip](https://github.com/Marku-a/SHTETL-FINDER/raw/main/shtetl-finder.zip).
+2. נכנסים אל [claude.ai/customize/plugins](https://claude.ai/customize/plugins), בוחרים **Add** ואז **Upload plugin**, ובוחרים את הקובץ.
+3. פותחים פרויקט חדש בקלוד וכותבים: "תתחיל לחקור את המשפחה שלי עם Shtetl Finder".
+
+**עוד בעברית:** [כל היכולות, דוגמה ומה כדאי לדעת לפני שמתחילים](README.he.md) · [התאמה למשפחות ממקום אחר](plugins/shtetl-finder/ADAPTING.he.md)
+
+</div>
+
+---
+
+## In English
 
 <img src="plugins/shtetl-finder/images/how-it-works-en.jpg" alt="Shtetl Finder in six steps: 1. Ask: who was the family, where did they come from, and what is at home. 2. Search: archives in Poland, Israel and around the world. 3. Read: old documents and headstones. 4. Cross-reference: names, spellings, addresses and relatives. 5. Verify: what is proven and what is only a hypothesis. 6. Build: a family booklet with all documents." width="480">
 
-Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad. [עברית](README.he.md)
+Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad.
 
 You add the plugin and it asks you about your family: names, places, what you already have at home. Then Claude searches archives and databases, compares what it finds, tells you what is proven and what is only a hypothesis, and can build a family booklet in which every document is shown, translated and explained.
 
