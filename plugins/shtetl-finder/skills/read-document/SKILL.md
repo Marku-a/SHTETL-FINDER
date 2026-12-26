@@ -4,7 +4,7 @@ description: Reads and translates an old document image, such as a civil record,
 ---
 # Read an old document
 
-For a gravestone, use the `gravestone` skill.
+For a gravestone, use the `gravestone` skill. Before searching any site for a related record, load the `research` skill.
 
 ## 1. See it properly
 Look at the whole page first, then crop and enlarge the part that matters. Work from the sharpest version there is. Straighten and raise contrast on a copy, and keep the original untouched. If it is still unreadable, say so and ask for a better scan or for help from someone who reads that script.

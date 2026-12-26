@@ -6,6 +6,8 @@ description: Starts or resumes research into a family that came from Poland and 
 
 This plugin is built for families whose origin is in Poland, mainly Jewish families, who later moved to Israel or to another country. Speak the user's language throughout. They may know nothing about genealogy, so explain each term once, in a few words.
 
+**Any search, even one small lookup, needs the `research` skill loaded first**, also when it is only part of a larger request. It has the check of which sites open, the guide to the archives and the log. 
+
 ## 1. Look before asking
 Look for an existing `family-research/` folder (or the same files in the project's files or memory). If it exists, read `research-log.md` and `open-questions.md`, say in a few lines where things stand, and continue from there. Do not repeat the interview.
 

@@ -57,6 +57,6 @@ Every fact goes into `family.md` with the ID it came from, such as "K1, person I
 - **Other people's work.** Credit whoever did it. Before a photo, a page or a long quote goes into anything shared, the user needs the permission of its owner.
 
 ## 5. Report, then go on
-In a few lines: what came in, what is new, what conflicts, what cannot be right, and which searches it saves. Then propose at most three facts that are worth checking against a document first: the links that the rest of the tree hangs on. Continue with the `research` skill.
+In a few lines: what came in, what is new, what conflicts, what cannot be right, and which searches it saves. Then propose at most three facts that are worth checking against a document first: the links that the rest of the tree hangs on. Load the `research` skill before any search.
 
 If something in a relative's work turns out wrong, say it kindly and show the document. They did the work without today's indexes.

@@ -10,6 +10,8 @@ description: Builds or updates a family history booklet as a single web page, wi
 - Conflicts and open questions have their own place. Nobody has to guess what is missing.
 - Living people stay out, unless they agreed.
 
+If something is missing and has to be searched for, load the `research` skill first.
+
 ## Steps
 1. Read `family.md`, `decisions.md` and the documents. Agree with the user on the language or languages (ask whether relatives need a second one; a single button on the page can switch between two), the branch to focus on, and the title. Suggested order: cover, tree, about the name, one chapter per generation from the oldest, open questions.
 2. Write `booklet.json`. The format is in [references/format.md](references/format.md). Mark the document images first with the `read-document` skill.

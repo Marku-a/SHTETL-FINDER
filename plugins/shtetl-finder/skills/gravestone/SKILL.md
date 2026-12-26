@@ -4,6 +4,8 @@ description: Reads a gravestone photo, mainly Jewish stones in Hebrew, including
 ---
 # Read a gravestone
 
+**Any search, even one small lookup, needs the `research` skill loaded first**, also when it is only part of a larger request. It has the check of which sites open, the guide to the archives and the log. This skill only reads the stone.
+
 A stone can add a whole generation, because it gives the father's name. It may also hide the name of the person in the poem itself.
 
 ## 1. Find the best photo
@@ -32,7 +34,7 @@ Convert the full date with `python3 "${CLAUDE_PLUGIN_ROOT}/skills/research/scrip
 2. Convert all that remain at once: `dates.py list --year 5654,5655 --month sivan --day 16,17`. If the stone names the weekday, add `--weekday thu`; it often leaves one date.
 3. Compare with every other source: the cemetery database, a death record, a tree, an obituary. Say which reading each one supports.
 
-A match with another source makes that reading a strong hypothesis, not proof, and the source must not itself come from this stone. The shape of one worn letter, by itself, makes a hypothesis and no more. Open your answer with the short list, not with a single date, and never leave out a reading that another source supports.
+A match with another source makes that reading a strong hypothesis, not proof, and the source must not itself come from this stone. The shape of one worn letter, by itself, makes a hypothesis and no more. Open your answer with the short list, all readings side by side with what speaks for each. You may say which looks likelier, but a worn letter cannot rule the others out, so never write "1892 and not 1894" and do not put one year in a headline, a tree or a booklet without the others. Only a clearly visible stroke, or an independent document, removes a reading.
 
 ## 4. Look for hidden names
 Verses on Ashkenazi stones often carry the name of the person. Check, in this order:

@@ -1,6 +1,6 @@
 ---
 name: research
-description: Searches archives, indexes, newspapers, directories and cemetery databases for a family from Poland, at the origin and where they moved, cross-checks names and spellings, and records what was proven. Use when looking for a birth, marriage, death, immigration, address, business or gravestone of an ancestor, or when asked who someone's parents were.
+description: Load this BEFORE any web search or archive lookup about an ancestor, even when the search is only one part of a request that also involves a gravestone, a document or a booklet. Checks which archive sites open, searches indexes, archives, newspapers and cemetery databases for families from Poland and where they moved, and cross-checks names and spellings. Use to find a birth, marriage, death, immigration, address, business, grave or parents.
 ---
 # Research a family
 
