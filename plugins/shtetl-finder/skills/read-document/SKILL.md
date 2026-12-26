@@ -1,0 +1,32 @@
+---
+name: read-document
+description: Reads and translates an old document image, such as a civil record, passport, certificate, passenger list, directory page or newspaper notice, and marks the important parts on it. Use when the user shares a scan or photo of a family document, or a record needs transcribing.
+---
+# Read an old document
+
+For a gravestone, use the `gravestone` skill.
+
+## 1. See it properly
+Look at the whole page first, then crop and enlarge the part that matters. Work from the sharpest version there is. Straighten and raise contrast on a copy, and keep the original untouched. If it is still unreadable, say so and ask for a better scan or for help from someone who reads that script.
+
+## 2. Transcribe before translating
+Write what is there, line by line, in the original script and spelling. Mark doubtful letters with `[?]` and missing text with `[...]`. Do not fold in what you expect: if you are looking for a name, first read the letters without it, then compare with how the same clerk writes those letters elsewhere on the page.
+
+Common traps: similar letters in Cyrillic and German handwriting; month names; numbers written as words (trust the words over a digit); grammar endings on names; the page's neighbouring record; a heading that began on the page before.
+
+## 3. Extract the facts
+Type of record, number, place, date of event and date of registration, every person with role, age, trade, residence, parents and maiden names, witnesses, signatures, margin notes, stamps. Check arithmetic: age against birth year, Julian against Gregorian date.
+
+## 4. Mark it
+Every document shown to the family gets red frames on the important parts, with a number for each and, below the image, the original text, the translation, and a short explanation of why it matters.
+
+Write the boxes in a JSON file, as fractions of the width and height (left, top, right, bottom):
+```json
+[{"n": 1, "box": [0.12, 0.30, 0.55, 0.36]}, {"n": 2, "box": [0.10, 0.62, 0.40, 0.70]}]
+```
+Then run `python3 "${CLAUDE_PLUGIN_ROOT}/skills/read-document/scripts/mark_document.py" scan.jpg boxes.json marked.jpg`. It needs the Pillow package. If the path is not filled in, the script is in this skill's `scripts/` folder. If scripts cannot run here, describe the place of each part in words. **Open the result and check that each frame sits on the right words.** Fix and repeat until it does.
+
+## 5. Record it
+Save the original and the marked copy in `family-research/documents/`, and write the source in full: archive, record group and unit, record number, page or scan number, link, and date seen. Update `family.md` with the level of each fact. A fact is "proven" only for what the document states: a passenger list proves what was declared, not that it was true.
+
+Then say what the document changes, and what to look for next because of it.

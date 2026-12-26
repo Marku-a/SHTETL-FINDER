@@ -1,0 +1,56 @@
+---
+name: gravestone
+description: Reads a gravestone photo, mainly Jewish stones in Hebrew, including worn letters, abbreviations, dates, symbols, and names hidden in acrostics or marked letters. Use when the user shares a gravestone photo, looks for a grave, or asks about an acrostic or code on a stone.
+---
+# Read a gravestone
+
+A stone can add a whole generation, because it gives the father's name. It may also hide the name of the person in the poem itself.
+
+## 1. Find the best photo
+Look for the largest version on the site, and other photos of the same stone. Side light shows worn letters best, so ask a visitor for one if the stone matters. Never clean, dig or touch a stone, or ask a stranger to: that is for the cemetery's own conservators.
+
+Photos belong to whoever took them. Ask before publishing, and give the credit they ask for.
+
+## 2. Read line by line
+Write each line exactly, right to left, in a text file, one stone line per text line. Use:
+- `?` for one letter you cannot read (not a guess)
+- `/` between the two halves of a line, if the poem is built in halves or columns
+
+Read it twice, some time apart, before comparing it with the database's version. If the two differ, show both. Keep "read on the stone" apart from "according to the database".
+
+Common parts: פ"נ or פ"ט (here lies), ב"ר or בר (son of), בת (daughter of), ז"ל (of blessed memory), הלוי (Levite), הכהן (Kohen), נפטר/ה or נפ' (died), תנצב"ה (closing blessing). Symbols: raised hands for a Kohen, a jug for a Levite, candles for a woman, books for a scholar, a broken tree or candle for a life cut short.
+
+## 3. The date
+Hebrew letters give the year, usually without the thousands: תר"ן is 650, which is 5650.
+`python3 "${CLAUDE_PLUGIN_ROOT}/skills/gravestone/scripts/stone.py" year "תר\"ן"`
+Convert the full date with `python3 "${CLAUDE_PLUGIN_ROOT}/skills/research/scripts/dates.py" hebrew 5650 Iyar 25`. The Hebrew day begins at the sunset before.
+
+## 4. Look for hidden names
+Verses on Ashkenazi stones often carry the name of the person. Check, in this order:
+1. **First letters of the lines** (acrostic). Skip opening lines such as פ"נ; the name may begin at line 2 or 3.
+2. **First letters of the half lines**, when the poem is written in halves or columns.
+3. **The first word** of each line, and larger, dotted or decorated letters.
+4. **Last letters of the lines.**
+5. **A year in marked letters** (chronogram): add the values of the marked letters only, with `stone.py sum "..."`.
+6. **A verse or phrase chosen for the name**, or the name worked into the sentence.
+
+Run `python3 "${CLAUDE_PLUGIN_ROOT}/skills/gravestone/scripts/stone.py" acrostic stone.txt --names "אברהם,צבי,יעקב"`. List the names the family would expect: the person, both parts of a double name, the father, and Yiddish partners. It checks 1, 2 and 4 with worn letters left open.
+
+If a script path is not filled in, look for the script in the `scripts/` folder of the skill it belongs to. If scripts cannot run here, do the step by hand and say so.
+
+Then open the photo again and check every letter that the name needs, one by one. Knowing the name makes you see it, so ask what each letter looks like without the name.
+
+## 5. How sure is it?
+| What you see | Level |
+|---|---|
+| Every letter clear, in consecutive line openings, spelling a full name of four letters or more | The acrostic is proven. Whose name it is still has to be shown |
+| Some letters worn, but every readable one fits, and the name is known from another source | Strong hypothesis |
+| Letters picked from half lines or skipped lines, or several unreadable | Hypothesis |
+| Two or three letters, or a name found only after trying many patterns | Probably chance. Mention it only as such |
+
+Small strokes or dots above letters may mark an acrostic, an abbreviation, a number, or be damage. If the same mark also appears on letters outside the name, it does not support the name. Say what you do not know.
+
+An acrostic gives a first name and sometimes the father's. It does not prove the link to your family. Cross-check the date, father and place with the `research` skill.
+
+## 6. Show it
+Mark the photo with numbered frames using the `read-document` skill: one frame per letter of the name, and an enlarged strip of the worn ones, so that the family can judge for themselves. Ask a relative who reads Hebrew about one clear crop and one exact question, before telling them what you think it says.

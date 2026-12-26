@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "shtetl-finder",
+  "description": "Shtetl Finder: research the roots of a family from Poland with Claude.",
+  "owner": {
+    "name": "Shtetl Finder"
+  },
+  "plugins": [
+    {
+      "name": "shtetl-finder",
+      "source": "./plugins/shtetl-finder",
+      "description": "For families that came from Poland and moved to Israel or abroad. Asks you about the family, searches archives, cross-checks names and records, reads old documents and gravestones, writes to archives, and builds a family booklet with every document shown and explained.",
+      "category": "productivity"
+    }
+  ]
+}
