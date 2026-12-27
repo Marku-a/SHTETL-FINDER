@@ -1,6 +1,6 @@
 # Shtetl Finder
 
-<img src="images/how-it-works-en.jpg" alt="Shtetl Finder in six steps: 1. Ask: who was the family, where did they come from, and what is at home. 2. Search: archives in Poland, Israel and around the world. 3. Read: old documents and headstones. 4. Cross-reference: names, spellings, addresses and relatives. 5. Verify: what is proven and what is only a hypothesis. 6. Build: a family booklet with all documents." width="480">
+![Shtetl Finder in six steps: 1. Ask: who was the family, where did they come from, and what is at home. 2. Search: archives in Poland, Israel and around the world. 3. Read: old documents and headstones. 4. Cross-reference: names, spellings, addresses and relatives. 5. Verify: what is proven and what is only a hypothesis. 6. Build: a family booklet with all documents.](images/how-it-works-en.jpg)
 
 Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad. [עברית](README.he.md)
 
@@ -18,6 +18,15 @@ You add the plugin and it asks you about your family: names, places, what you al
 | `booklet` | A family booklet in one or two languages, as a private page you can open on your phone or as a file |
 | `check-draft` | A test before you show anything to the family |
 
+## Try it
+Three requests to start with:
+
+1. "Start researching my family with Shtetl Finder. My grandfather was born in Radom around 1905 and moved to Haifa in 1934."
+2. "Read this birth record, translate it, and mark the parents' names on it." Attach a scan or a photo.
+3. "What does this gravestone say, and is a name hidden in the first letters of the lines?" Attach a photo.
+
+More: "Here is my cousin's tree (GEDCOM). What is documented in it and what is not?" or "Write to the State Archive in Lublin and ask for this marriage record."
+
 ## Install
 It is made for **Claude Projects**: one chat, several threads working side by side, shared files and memory.
 
@@ -31,12 +40,20 @@ It also works in a regular Claude chat, where everything runs in one conversatio
 /plugin install shtetl-finder --marketplace Marku-a/SHTETL-FINDER
 ```
 
+## If something does not work
+- **Claude does not use the plugin.** Start a new chat or thread, and name it: "with Shtetl Finder".
+- **An archive does not open.** Ask Claude which sites are blocked and what to do about each one. Usually you allow the site in the environment's settings, or connect a browser on your computer.
+- **A script does not run.** The scripts need Python 3, and marking documents also needs the Pillow package. Without them Claude does the same step by hand.
+- **The booklet does not open on your phone.** Ask for a private page (an artifact) or a PDF.
+
+Questions, mistakes and ideas: [open an issue on GitHub](https://github.com/Marku-a/SHTETL-FINDER/issues). Issues are public, so leave out family details. For a security problem, open an issue that only asks for a private contact, without the details.
+
 ## Good to know
 - **Not every site opens for Claude.** Many archives block automated access, and a project's cloud threads reach only the sites that its environment allows. You can allow more sites in the environment's settings, or let Claude work through a browser on your computer. You sign in and pass human checks yourself.
 - **It uses your Claude plan.** Reading hundreds of scanned pages is expensive, so the plugin gives an estimate and waits for you first.
 - **Tested places**: Poland (Warsaw most of all), Israel and Canada. Advice for other destinations is general.
 - **There are no guarantees.** Many records were destroyed. Claude can misread old handwriting, so check important findings in the document itself.
-- **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people.
+- **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. The full text is in [PRIVACY.md](PRIVACY.md).
 
 From somewhere else? See [ADAPTING.md](ADAPTING.md).
 

@@ -17,7 +17,7 @@ Number and place, date and hour, the person reporting with age, trade and reside
 |---|---|---|
 | JRI-Poland, jri-poland.org | Main index of Jewish vital records | Free account; the user accepts the terms. Check them before publishing screenshots |
 | JewishGen, jewishgen.org | Databases by country, cemetery registry (JOWBR), family finder, yizkor books | Free account |
-| Geneteka, geneteka.genealodzy.pl | Volunteer index of Polish records, some Jewish | Free, no account, opens in an ordinary browser, so it is a good first try. It holds only some Jewish registers (for Warsaw, a few districts). Check the list of what is covered: no results means little outside it |
+| Geneteka, geneteka.genealodzy.pl | Volunteer index of Polish records, some Jewish | Free, no account, opens in an ordinary browser, so it is a good first try. It holds only some Jewish registers (for Warsaw, a few districts). Jewish registers are the places marked "(mojż.)". If the town has no such entry, an empty result says nothing. The scan icon beside a result leads to the image, in Skanoteka or Szukaj w Archiwach |
 | Szukaj w Archiwach, szukajwarchiwach.gov.pl | Polish State Archives catalogue and scans | Free. Search by town and record group rather than by surname |
 | Skanoteka, skanoteka.genealodzy.pl | Register scans, including Warsaw Jewish registers 1826–1865 | Free |
 | FamilySearch, familysearch.org | Register images and indexes | Free account; some images only at its centers |

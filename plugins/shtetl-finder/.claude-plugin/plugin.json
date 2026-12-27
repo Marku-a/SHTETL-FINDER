@@ -1,6 +1,6 @@
 {
   "name": "shtetl-finder",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "For families that came from Poland and moved to Israel or abroad. Asks you about the family, brings in trees and research you already have, searches archives, cross-checks names and records, reads old documents and gravestones, writes to archives, and builds a family booklet with every document shown and explained.",
   "author": {
     "name": "Shtetl Finder"
@@ -13,5 +13,7 @@
     "jewish-genealogy",
     "shtetl"
   ],
-  "displayName": "Shtetl Finder"
+  "displayName": "Shtetl Finder",
+  "homepage": "https://github.com/Marku-a/SHTETL-FINDER",
+  "repository": "https://github.com/Marku-a/SHTETL-FINDER"
 }
