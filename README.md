@@ -1,4 +1,4 @@
-<p align="center"><img src="plugins/shtetl-finder/.claude-plugin/icon.png" alt="Shtetl Finder" width="160"></p>
+<p align="center"><img src="images/logo.png" alt="Shtetl Finder" width="160"></p>
 
 <h1 align="center">Shtetl Finder · שטעטל פיינדר</h1>
 
@@ -6,7 +6,7 @@
 
 ## English
 
-<img src="plugins/shtetl-finder/images/how-it-works-en.jpg" alt="Shtetl Finder in six steps: 1. Ask: who was the family, where did they come from, and what is at home. 2. Search: archives in Poland, Israel and around the world. 3. Read: old documents and headstones. 4. Cross-reference: names, spellings, addresses and relatives. 5. Verify: what is proven and what is only a hypothesis. 6. Build: a family booklet with all documents." width="480">
+<img src="images/how-it-works-en.jpg" alt="Shtetl Finder in six steps: 1. Ask: who was the family, where did they come from, and what is at home. 2. Search: archives in Poland, Israel and around the world. 3. Read: old documents and headstones. 4. Cross-reference: names, spellings, addresses and relatives. 5. Verify: what is proven and what is only a hypothesis. 6. Build: a family booklet with all documents." width="480">
 
 Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad.
 
@@ -76,7 +76,7 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 
 ## עברית
 
-<img src="plugins/shtetl-finder/images/how-it-works-he.jpg" alt="שטעטל פיינדר בשישה צעדים: 1. שואל מי המשפחה, מאיפה באה ומה יש בבית. 2. מחפש בארכיונים בפולין, בישראל ובעולם. 3. קורא מסמכים ישנים ומצבות. 4. מצליב שמות, איותים, כתובות וקרובים. 5. בודק מה מוכח ומה רק השערה. 6. בונה ספרון משפחתי עם כל המסמכים." width="480">
+<img src="images/how-it-works-he.jpg" alt="שטעטל פיינדר בשישה צעדים: 1. שואל מי המשפחה, מאיפה באה ומה יש בבית. 2. מחפש בארכיונים בפולין, בישראל ובעולם. 3. קורא מסמכים ישנים ומצבות. 4. מצליב שמות, איותים, כתובות וקרובים. 5. בודק מה מוכח ומה רק השערה. 6. בונה ספרון משפחתי עם כל המסמכים." width="480">
 
 חקר שורשים עם קלוד, למשפחות שמקורן בפולין, בעיקר משפחות יהודיות, ושעברו לישראל או לחו"ל.
 

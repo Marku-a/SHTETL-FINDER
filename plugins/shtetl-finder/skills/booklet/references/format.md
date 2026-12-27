@@ -22,7 +22,7 @@
           "claim": "Hersz was a baker in Lublin.",
           "level": "proven",
           "basis": "document",
-          "image": "documents/1878_birth_abram_marked.jpg",
+          "image": "documents/[file name of the marked copy]",
           "alt": "Birth record of Abram Rozen, 1878",
           "frames": [
             {"n": 1, "original": "Герш Розенъ", "translation": "Hersz Rozen", "why": "The father's name"}
@@ -40,7 +40,7 @@
 
 - `level`: `proven`, `strong`, `hypothesis` or `family`. For a person in the tree, it is the level of the link to the parents, so it is needed only when there are parents. A proven link also needs `source`.
 - `basis`: `document`, `index`, `published` or `testimony`. `index` is a database made from records, such as JRI-Poland. `published` is what somebody wrote: an encyclopedia, a book, an article, an online tree. `document` always needs an image, and `proven` always needs `document`. `testimony` goes with `family`.
-- `image` is relative to the JSON file: JPG, PNG or WebP. For a claim that rests on several documents, give a list of images. When several claims use the same image, name it in each: the page shows it once, and later claims link back to it.
+- `image` is the path from the JSON file to the picture, in a format that every browser shows. For a claim that rests on several documents, give a list of images. When several claims use the same image, name it in each: the page shows it once, and later claims link back to it.
 - `spouses` puts a couple in the same generation. Parents of the same child are placed together without it.
 - A person may have `"living": true`. They stay out of the page, unless they agreed.
 - `lang`: the language of the page. Hebrew and Yiddish pages run right to left.
