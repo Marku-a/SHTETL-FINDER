@@ -41,9 +41,10 @@ More: "Here is my cousin's tree (GEDCOM). What is documented in it and what is n
 ### Install
 It is made for **Claude Projects**: one chat, several threads working side by side, shared files and memory.
 
-1. Download [shtetl-finder.zip](https://github.com/Marku-a/SHTETL-FINDER/raw/main/shtetl-finder.zip).
-2. Open [claude.ai/customize/plugins](https://claude.ai/customize/plugins), choose **Add**, then **Upload plugin**, and pick the file.
-3. Create a new project and write: "Start researching my family with Shtetl Finder". Threads that were already open before you added the plugin may not have it.
+1. Open [Shtetl Finder in Claude's plugin directory](<https://claude.ai/customize/plugins/id/d8e8f646-80a8-4b8a-8153-84bb55ef5caf%40anthropic-plugin-directory?via=directory>) and add it.
+2. Create a new project and write: "Start researching my family with Shtetl Finder". Threads that were already open before you added the plugin may not have it.
+
+If the page does not open, download [shtetl-finder.zip](https://github.com/Marku-a/SHTETL-FINDER/raw/main/shtetl-finder.zip), and in [claude.ai/customize/plugins](https://claude.ai/customize/plugins) choose **Add**, then **Upload plugin**.
 
 It also works in a regular Claude chat, where everything runs in one conversation and the two helper agents may be missing, and in Claude Code, where one line installs it:
 
@@ -111,9 +112,10 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 ### התקנה
 הפלאגין מותאם ל-**Claude Projects**: צ'אט אחד, כמה שרשורים שעובדים במקביל, קבצים משותפים וזיכרון.
 
-1. מורידים את הקובץ [shtetl-finder.zip](https://github.com/Marku-a/SHTETL-FINDER/raw/main/shtetl-finder.zip).
-2. נכנסים אל [claude.ai/customize/plugins](https://claude.ai/customize/plugins), בוחרים **Add** ואז **Upload plugin**, ובוחרים את הקובץ.
-3. פותחים פרויקט חדש וכותבים: "תתחיל לחקור את המשפחה שלי עם Shtetl Finder". ייתכן ששרשורים שכבר היו פתוחים לפני ההוספה לא יכירו את הפלאגין.
+1. פותחים את [Shtetl Finder בחנות הפלאגינים של Claude](<https://claude.ai/customize/plugins/id/d8e8f646-80a8-4b8a-8153-84bb55ef5caf%40anthropic-plugin-directory?via=directory>) ומוסיפים אותו.
+2. פותחים פרויקט חדש וכותבים: "תתחיל לחקור את המשפחה שלי עם Shtetl Finder". ייתכן ששרשורים שכבר היו פתוחים לפני ההוספה לא יכירו את הפלאגין.
+
+אם הדף לא נפתח, מורידים את [shtetl-finder.zip](https://github.com/Marku-a/SHTETL-FINDER/raw/main/shtetl-finder.zip), וב-[claude.ai/customize/plugins](https://claude.ai/customize/plugins) בוחרים **Add** ואז **Upload plugin**.
 
 הוא עובד גם בצ'אט רגיל של קלוד, שם הכול קורה בשיחה אחת ואולי בלי שני סוכני העזר, וגם ב-Claude Code, שם מתקינים בשורה אחת:
 
