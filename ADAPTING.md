@@ -4,7 +4,7 @@
 
 Shtetl Finder is built for families from Poland. If yours came from somewhere else, copy it and let Claude adapt it. The method (evidence levels, cross-checking, reading documents, letters, booklet, checks) stays as it is. What changes is the list of archives and the naming customs.
 
-Copy the folder, open it with Claude, and say:
+Copy the folder `plugins/shtetl-finder`, open it with Claude, and say:
 
 > Adapt this plugin to families from [place]. Keep the method. Replace the Poland guide with one for [place], in the same format, using current information from the archives' own websites. Mark every source as "not tested" until we have found a known record in it.
 

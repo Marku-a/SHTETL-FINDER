@@ -29,7 +29,7 @@
           ],
           "note": "What is uncertain or conflicting.",
           "source": "State Archive, record group, unit, record 55",
-          "url": "https://..."
+          "url": "[web address of the record]"
         }
       ]
     }

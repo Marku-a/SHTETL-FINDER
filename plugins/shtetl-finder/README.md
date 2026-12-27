@@ -1,6 +1,6 @@
 # Shtetl Finder
 
-Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad. [עברית](README.he.md)
+Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad.
 
 You add the plugin and it asks you about your family: names, places, what you already have at home. If someone in the family has already done research, you can bring in all of it, and it becomes your family's knowledge base: sorted, with its source, and with conflicts marked. It stays in your own project. Then Claude searches archives and databases, compares what it finds, tells you what is proven and what is only a hypothesis, and can build a family booklet in which every document is shown, translated and explained.
 
@@ -25,34 +25,26 @@ Three requests to start with:
 
 More: "Here is my cousin's tree (GEDCOM). What is documented in it and what is not?" or "Write to the State Archive in Lublin and ask for this marriage record."
 
-## Install
-It is made for **Claude Projects**: one chat, several threads working side by side, shared files and memory.
+## Where it works
+It is made for **Claude Projects**: one chat, several threads working side by side, shared files and memory. Create a project and write: "Start researching my family with Shtetl Finder". Threads that were already open before you added the plugin may not have it.
 
-1. Download [shtetl-finder.zip](https://github.com/Marku-a/SHTETL-FINDER/raw/main/shtetl-finder.zip).
-2. Open [claude.ai/customize/plugins](https://claude.ai/customize/plugins), choose **Add**, then **Upload plugin**, and pick the file.
-3. Create a new project and write: "Start researching my family with Shtetl Finder". Threads that were already open before you added the plugin may not have it.
-
-It also works in a regular Claude chat, where everything runs in one conversation and the two helper agents may be missing, and in Claude Code, where one line installs it:
-
-```
-/plugin install shtetl-finder --marketplace Marku-a/SHTETL-FINDER
-```
+It also works in a regular Claude chat, where everything runs in one conversation and the two helper agents may be missing, and in Claude Code.
 
 ## If something does not work
 - **Claude does not use the plugin.** Start a new chat or thread, and name it: "with Shtetl Finder".
-- **An archive does not open.** Ask Claude which sites are blocked and what to do about each one. Usually you allow the site in the environment's settings, or connect a browser on your computer.
-- **Claude cannot draw on a document or build the page.** Turn on code execution in Claude's settings. Without it, Claude describes the places in words.
+- **An archive does not open.** Ask Claude which sites are blocked and what to do about each one. Some can be opened through a browser on your computer, and some you search yourself.
+- **Claude cannot draw on a document or build the page.** This needs code execution. Without it, Claude describes the places in words.
 - **The booklet does not open on your phone.** Ask for a private page (an artifact) or a PDF.
 
 Questions, mistakes and ideas: [open an issue on GitHub](https://github.com/Marku-a/SHTETL-FINDER/issues). Issues are public, so leave out family details. For a security problem, open an issue that only asks for a private contact, without the details.
 
 ## Good to know
-- **Not every site opens for Claude.** Many archives block automated access, and a project's cloud threads reach only the sites that its environment allows. You can allow more sites in the environment's settings, or let Claude work through a browser on your computer. You sign in and pass human checks yourself.
+- **Not every site opens for Claude.** Many archives block automated access, and a project's cloud threads reach only the sites that its environment allows. You decide which more to allow, or let Claude work through a browser on your computer. You sign in and pass human checks yourself.
 - **It uses your Claude plan.** Reading hundreds of scanned pages is expensive, so the plugin gives an estimate and waits for you first.
 - **Tested places**: Poland (Warsaw most of all), Israel and Canada. Advice for other destinations is general.
 - **There are no guarantees.** Many records were destroyed. Claude can misread old handwriting, so check important findings in the document itself.
-- **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. Full text: [Privacy](https://github.com/Marku-a/SHTETL-FINDER/blob/83ee02bc140608cbb57a29762f8de821ae63eed5/plugins/shtetl-finder/PRIVACY.md).
+- **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. Full text: [Privacy](PRIVACY.md).
 
-From somewhere else? See [ADAPTING.md](ADAPTING.md).
+Hebrew instructions, an example booklet and a guide for families from other places are on the [GitHub page](https://github.com/Marku-a/SHTETL-FINDER).
 
 This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohen, to JewishGen, or to any archive or website it mentions.

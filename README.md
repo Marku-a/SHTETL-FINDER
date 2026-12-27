@@ -66,7 +66,7 @@ Questions, mistakes and ideas: [open an issue on GitHub](https://github.com/Mark
 - **There are no guarantees.** Many records were destroyed. Claude can misread old handwriting, so check important findings in the document itself.
 - **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. The full text is in [PRIVACY.md](plugins/shtetl-finder/PRIVACY.md).
 
-From somewhere else? See [ADAPTING.md](plugins/shtetl-finder/ADAPTING.md).
+From somewhere else? See [ADAPTING.md](ADAPTING.md).
 
 This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohen, to JewishGen, or to any archive or website it mentions.
 
@@ -140,7 +140,7 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 - **אין הבטחות.** הרבה רשומות הושמדו. קלוד יכול לטעות בקריאת כתב יד ישן, ולכן כדאי לבדוק ממצאים חשובים במסמך עצמו.
 - **פרטיות.** לפלאגין אין שרת משלו והוא לא אוסף כלום. הקבצים נשארים איפה שאתם שומרים אותם עם קלוד, אבל חיפוש שולח את השמות שמחפשים לאתר שבו מחפשים, ומכתב מגיע לארכיון. חשבו לפני שמפרסמים משהו על אנשים חיים. הנוסח המלא (באנגלית): [PRIVACY.md](plugins/shtetl-finder/PRIVACY.md).
 
-המשפחה הגיעה ממקום אחר? ראו [איך מתאימים את הפלאגין](plugins/shtetl-finder/ADAPTING.he.md).
+המשפחה הגיעה ממקום אחר? ראו [איך מתאימים את הפלאגין](ADAPTING.he.md).
 
 הפלאגין אינו קשור לספר *Shtetl Finder* של Chester G. Cohen משנת 1980, ל-JewishGen או לאף ארכיון או אתר שמוזכרים בו.
 

@@ -57,7 +57,7 @@ The guides are in the `research` skill, under `references/regions/`:
 
 Usually you need the guide of the destination first, to find the exact town and the original name, and then the guide for Poland.
 
-If the family did not come from Poland, say so plainly: the method still works, but the archive lists do not fit. Offer to adapt the plugin with them, following `ADAPTING.md` in the plugin's folder.
+If the family did not come from Poland, say so plainly: the method still works, but the archive lists do not fit. Offer to go on with the method alone. First build a short guide for their region in `family-research/`, in the format of the Poland guide, from the archives' own websites, and mark every source "not tested" until a known record was found in it.
 
 ## 5. Show the plan and begin
 Show at most five first steps, cheapest and most promising first. Checking a key link from a relative's tree against its document often belongs here. Do not plan a search that the family has already done well. For each step say what it could reveal. Say what you need from the user (signing in somewhere, a photo of a document). Then start the first step that needs nothing from them, with the `research` skill.

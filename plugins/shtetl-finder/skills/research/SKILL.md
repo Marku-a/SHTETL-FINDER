@@ -37,7 +37,7 @@ A web search is not a search of an archive. Archives and indexes keep their reco
 | What happens | What it means | What to tell the user |
 |---|---|---|
 | The page opens | Search it | |
-| Refused before reaching the site ("host not allowed", a proxy or network policy error) | The environment blocks it | The exact host names to allow, such as `www.jri-poland.org`. In a Claude project: project settings, Cloud environment, the gear, Network access, add them under Allowed domains. New threads then reach them |
+| Refused before reaching the site ("host not allowed", a proxy or network policy error) | The environment blocks it | The exact names of the blocked sites, such as `www.jri-poland.org`. Whether to allow them is the user's decision, made in the project's own settings for network access. New threads then reach them |
 | The site itself refuses (403, a human check) or needs an account | It does not accept automated visits | Connect Claude in Chrome on their computer, so that you work in their browser. They sign in, pass human checks and accept terms themselves |
 | Neither is possible | | They search themselves: give the link, the exact words for each field, and ask them to paste the results or a screenshot |
 
