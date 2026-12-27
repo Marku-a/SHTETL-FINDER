@@ -1,4 +1,4 @@
-<p align="center"><img src="plugins/shtetl-finder/.claude-plugin/icon.png" alt="Shtetl Finder" width="160"></p>
+<p align="center"><img src="images/logo.png" alt="Shtetl Finder" width="160"></p>
 
 <h1 align="center">Shtetl Finder · שטעטל פיינדר</h1>
 
@@ -6,7 +6,7 @@
 
 ## English
 
-<img src="plugins/shtetl-finder/images/how-it-works-en.jpg" alt="Shtetl Finder in six steps: 1. Ask: who was the family, where did they come from, and what is at home. 2. Search: archives in Poland, Israel and around the world. 3. Read: old documents and headstones. 4. Cross-reference: names, spellings, addresses and relatives. 5. Verify: what is proven and what is only a hypothesis. 6. Build: a family booklet with all documents." width="480">
+<img src="images/how-it-works-en.jpg" alt="Shtetl Finder in six steps: 1. Ask: who was the family, where did they come from, and what is at home. 2. Search: archives in Poland, Israel and around the world. 3. Read: old documents and headstones. 4. Cross-reference: names, spellings, addresses and relatives. 5. Verify: what is proven and what is only a hypothesis. 6. Build: a family booklet with all documents." width="480">
 
 Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad.
 
@@ -29,6 +29,15 @@ A page from a booklet about an invented family. The people and records are not r
 
 <img src="images/example-en.jpg" alt="A birth record with numbered red frames, and a table with the original text, the translation and why each line matters" width="640">
 
+### Try it
+Three requests to start with:
+
+1. "Start researching my family with Shtetl Finder. My grandfather was born in Radom around 1905 and moved to Haifa in 1934."
+2. "Read this birth record, translate it, and mark the parents' names on it." Attach a scan or a photo.
+3. "What does this gravestone say, and is a name hidden in the first letters of the lines?" Attach a photo.
+
+More: "Here is my cousin's tree (GEDCOM). What is documented in it and what is not?" or "Write to the State Archive in Lublin and ask for this marriage record."
+
 ### Install
 It is made for **Claude Projects**: one chat, several threads working side by side, shared files and memory.
 
@@ -42,14 +51,22 @@ It also works in a regular Claude chat, where everything runs in one conversatio
 /plugin install shtetl-finder --marketplace Marku-a/SHTETL-FINDER
 ```
 
+### If something does not work
+- **Claude does not use the plugin.** Start a new chat or thread, and name it: "with Shtetl Finder".
+- **An archive does not open.** Ask Claude which sites are blocked and what to do about each one. Usually you allow the site in the environment's settings, or connect a browser on your computer.
+- **Claude cannot draw on a document or build the page.** Turn on code execution in Claude's settings. Without it, Claude describes the places in words.
+- **The booklet does not open on your phone.** Ask for a private page (an artifact) or a PDF.
+
+Questions, mistakes and ideas: [open an issue on GitHub](https://github.com/Marku-a/SHTETL-FINDER/issues). Issues are public, so leave out family details. For a security problem, open an issue that only asks for a private contact, without the details.
+
 ### Good to know
 - **Not every site opens for Claude.** Many archives block automated access, and a project's cloud threads reach only the sites that its environment allows. You can allow more sites in the environment's settings, or let Claude work through a browser on your computer. You sign in and pass human checks yourself.
 - **It uses your Claude plan.** Reading hundreds of scanned pages is expensive, so the plugin gives an estimate and waits for you first.
 - **Tested places**: Poland (Warsaw most of all), Israel and Canada. Advice for other destinations is general.
 - **There are no guarantees.** Many records were destroyed. Claude can misread old handwriting, so check important findings in the document itself.
-- **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people.
+- **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. The full text is in [PRIVACY.md](plugins/shtetl-finder/PRIVACY.md).
 
-From somewhere else? See [ADAPTING.md](plugins/shtetl-finder/ADAPTING.md).
+From somewhere else? See [ADAPTING.md](ADAPTING.md).
 
 This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohen, to JewishGen, or to any archive or website it mentions.
 
@@ -59,7 +76,7 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 
 ## עברית
 
-<img src="plugins/shtetl-finder/images/how-it-works-he.jpg" alt="שטעטל פיינדר בשישה צעדים: 1. שואל מי המשפחה, מאיפה באה ומה יש בבית. 2. מחפש בארכיונים בפולין, בישראל ובעולם. 3. קורא מסמכים ישנים ומצבות. 4. מצליב שמות, איותים, כתובות וקרובים. 5. בודק מה מוכח ומה רק השערה. 6. בונה ספרון משפחתי עם כל המסמכים." width="480">
+<img src="images/how-it-works-he.jpg" alt="שטעטל פיינדר בשישה צעדים: 1. שואל מי המשפחה, מאיפה באה ומה יש בבית. 2. מחפש בארכיונים בפולין, בישראל ובעולם. 3. קורא מסמכים ישנים ומצבות. 4. מצליב שמות, איותים, כתובות וקרובים. 5. בודק מה מוכח ומה רק השערה. 6. בונה ספרון משפחתי עם כל המסמכים." width="480">
 
 חקר שורשים עם קלוד, למשפחות שמקורן בפולין, בעיקר משפחות יהודיות, ושעברו לישראל או לחו"ל.
 
@@ -82,6 +99,15 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 
 <img src="images/example-he.jpg" alt="רשומת לידה עם מסגרות אדומות ממוספרות, וטבלה עם הטקסט המקורי, התרגום ולמה כל שורה חשובה" width="640">
 
+### מה לכתוב
+שלוש בקשות להתחלה:
+
+1. "תתחיל לחקור את המשפחה שלי עם Shtetl Finder. סבא שלי נולד בראדום בערך ב-1905 ועבר לחיפה ב-1934."
+2. "תקרא את רשומת הלידה הזאת, תתרגם אותה ותסמן עליה את שמות ההורים." מצרפים סריקה או תמונה.
+3. "מה כתוב במצבה הזאת, והאם מסתתר שם באותיות הראשונות של השורות?" מצרפים תמונה.
+
+ועוד: "הנה העץ של בת הדודה שלי (GEDCOM). מה מתועד בו ומה לא?" או "תכתוב לארכיון המדינה בלובלין ותבקש את רשומת הנישואים הזאת."
+
 ### התקנה
 הפלאגין מותאם ל-**Claude Projects**: צ'אט אחד, כמה שרשורים שעובדים במקביל, קבצים משותפים וזיכרון.
 
@@ -99,14 +125,22 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 
 </div>
 
+### אם משהו לא עובד
+- **קלוד לא משתמש בפלאגין.** פותחים צ'אט או שרשור חדש וכותבים במפורש "עם Shtetl Finder".
+- **ארכיון לא נפתח.** שואלים את קלוד אילו אתרים חסומים ומה עושים עם כל אחד. בדרך כלל מתירים את האתר בהגדרות הסביבה, או מחברים דפדפן במחשב.
+- **קלוד לא מצליח לסמן על מסמך או לבנות את הספרון.** מפעילים בהגדרות של קלוד את הרצת הקוד. בלעדיה קלוד מתאר את המקומות במילים.
+- **הספרון לא נפתח בטלפון.** מבקשים דף פרטי (artifact) או PDF.
+
+שאלות, טעויות ורעיונות: [פותחים פנייה ב-GitHub](https://github.com/Marku-a/SHTETL-FINDER/issues). הפניות גלויות לכולם, אז לא כותבים בהן פרטים על המשפחה. על בעיית אבטחה פותחים פנייה שרק מבקשת דרך פרטית ליצור קשר, בלי הפרטים.
+
 ### כדאי לדעת
 - **לא כל אתר נפתח לקלוד.** הרבה ארכיונים חוסמים גישה אוטומטית, והשרשורים בענן מגיעים רק לאתרים שהסביבה של הפרויקט מתירה. אפשר להתיר עוד אתרים בהגדרות הסביבה, או לתת לקלוד לעבוד דרך דפדפן במחשב שלכם. אתם מתחברים לאתרים ומסמנים "אני לא רובוט" בעצמכם.
 - **זה משתמש במכסה של המנוי שלכם.** קריאה של מאות דפים סרוקים יקרה, ולכן הפלאגין נותן קודם הערכה ומחכה להחלטה שלכם.
 - **המקומות שנבדקו:** פולין (בעיקר ורשה), ישראל וקנדה. ליעדים אחרים יש עצות כלליות בלבד.
 - **אין הבטחות.** הרבה רשומות הושמדו. קלוד יכול לטעות בקריאת כתב יד ישן, ולכן כדאי לבדוק ממצאים חשובים במסמך עצמו.
-- **פרטיות.** לפלאגין אין שרת משלו והוא לא אוסף כלום. הקבצים נשארים איפה שאתם שומרים אותם עם קלוד, אבל חיפוש שולח את השמות שמחפשים לאתר שבו מחפשים, ומכתב מגיע לארכיון. חשבו לפני שמפרסמים משהו על אנשים חיים.
+- **פרטיות.** לפלאגין אין שרת משלו והוא לא אוסף כלום. הקבצים נשארים איפה שאתם שומרים אותם עם קלוד, אבל חיפוש שולח את השמות שמחפשים לאתר שבו מחפשים, ומכתב מגיע לארכיון. חשבו לפני שמפרסמים משהו על אנשים חיים. הנוסח המלא (באנגלית): [PRIVACY.md](plugins/shtetl-finder/PRIVACY.md).
 
-המשפחה הגיעה ממקום אחר? ראו [איך מתאימים את הפלאגין](plugins/shtetl-finder/ADAPTING.he.md).
+המשפחה הגיעה ממקום אחר? ראו [איך מתאימים את הפלאגין](ADAPTING.he.md).
 
 הפלאגין אינו קשור לספר *Shtetl Finder* של Chester G. Cohen משנת 1980, ל-JewishGen או לאף ארכיון או אתר שמוזכרים בו.
 

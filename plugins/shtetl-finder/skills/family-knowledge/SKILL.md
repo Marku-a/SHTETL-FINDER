@@ -30,9 +30,7 @@ Keep each original unchanged in `family-research/materials/`. Give it a line in 
 "How they knew" matters most: saw the document, copied from another tree, heard it, or unknown. Ask the user if the material does not say. Under State, write what was not read.
 
 ## 3. Read it
-- **GEDCOM file.** Do not read it whole. Run
-  `python3 "${CLAUDE_PLUGIN_ROOT}/skills/family-knowledge/scripts/gedcom.py" FILE`
-  for a summary and a list of things that cannot be right. Then `--find NAME`, `--ancestors ID` for the direct line, and `--person ID` for everything about one person, with the sources given. Take in the line that the research is about, not the whole tree. If the path is not filled in, look in this skill's `scripts/` folder. If the letters come out wrong, try `--encoding cp1255` (Hebrew) or `cp1250` (Polish).
+- **GEDCOM file.** It is plain text, often with thousands of people, so do not read it whole. Search it, or go through it with a small program if you can run code. The format and the checks are in [references/gedcom.md](references/gedcom.md). Take in the line that the research is about, not the whole tree.
 - **Book or long file.** Contents and index first, then the pages that name the family. More than about 50 scanned pages: give an estimate and wait.
 - **Documents.** Use `read-document`, or `gravestone`. Read them yourself, even if someone translated them before.
 - **Photos.** Write down who identified the people, and what is written on the back.
@@ -53,7 +51,7 @@ Every fact goes into `family.md` with the ID it came from, such as "K1, person I
 - **Conflicts stay visible.** Write both versions with their sources, and add a question to `open-questions.md` with the document that would settle it. Never replace a fact, least of all a proven one, just because newer material says otherwise.
 - **Same name is not same person** here too. Before joining a person in a tree to one you already have, see `cross-checking.md` in the `research` skill.
 - **Old searches.** Put them in `research-log.md` as "done earlier", with who, when, where and which spellings. If the coverage is clear, do not repeat them. If it only says "searched, nothing found", mark the coverage unknown; a quick search again is fine.
-- **The living.** Do not copy details of people who may be alive. The script marks them and hides their dates.
+- **The living.** Do not copy details of people who may be alive. How to recognize them in a tree file is in [references/gedcom.md](references/gedcom.md).
 - **Other people's work.** Credit whoever did it. Before a photo, a page or a long quote goes into anything shared, the user needs the permission of its owner.
 
 ## 5. Report, then go on

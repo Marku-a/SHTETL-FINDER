@@ -20,11 +20,17 @@ Type of record, number, place, date of event and date of registration, every per
 ## 4. Mark it
 Every document shown to the family gets red frames on the important parts, with a number for each and, below the image, the original text, the translation, and a short explanation of why it matters.
 
-Write the boxes in a JSON file, as fractions of the width and height (left, top, right, bottom):
+Write down each box as fractions of the width and height (left, top, right, bottom), and keep the list in a file, so that a frame can be moved later:
 ```json
 [{"n": 1, "box": [0.12, 0.30, 0.55, 0.36]}, {"n": 2, "box": [0.10, 0.62, 0.40, 0.70]}]
 ```
-Then run `python3 "${CLAUDE_PLUGIN_ROOT}/skills/read-document/scripts/mark_document.py" scan.jpg boxes.json marked.jpg`. It needs the Pillow package. If the path is not filled in, the script is in this skill's `scripts/` folder. If scripts cannot run here, describe the place of each part in words. **Open the result and check that each frame sits on the right words.** Fix and repeat until it does.
+Then draw them on a **copy**, with whatever image tool you have here:
+- Turn the photo upright first, by its own orientation data, or the frames will land in the wrong place.
+- Red outline, about 1/400 of the longer side thick. No fill.
+- The number in white on a red circle, outside the frame, to its left when there is room, so that it hides no text.
+- Save under a new name, in high quality. Never over the original.
+
+If you cannot draw on images here, describe the place of each part in words. **Open the result and check that each frame sits on the right words.** Fix and repeat until it does.
 
 ## 5. Record it
 Save the original and the marked copy in `family-research/documents/`, and write the source in full: archive, record group and unit, record number, page or scan number, link, and date seen. Update `family.md` with the level of each fact. A fact is "proven" only for what the document states: a passenger list proves what was declared, not that it was true.

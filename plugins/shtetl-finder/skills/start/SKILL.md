@@ -9,7 +9,7 @@ This plugin is built for families whose origin is in Poland, mainly Jewish famil
 **Any search, even one small lookup, needs the `research` skill loaded first**, also when it is only part of a larger request. It has the check of which sites open, the guide to the archives and the log. 
 
 ## 1. Look before asking
-Look for an existing `family-research/` folder (or the same files in the project's files or memory). If it exists, read `research-log.md` and `open-questions.md`, say in a few lines where things stand, and continue from there. Do not repeat the interview.
+Look for an existing `family-research/` folder (or the same files in the project's files). If it exists, read `research-log.md` and `open-questions.md`, say in a few lines where things stand, and continue from there. Do not repeat the interview.
 
 ## 2. Interview
 Ask in small groups of 2 to 4 questions, not one long form. "I don't know" is a fine answer. Skip whatever the user already told you.
@@ -44,7 +44,7 @@ Fact levels, used everywhere in this plugin:
 ## In a Claude project (with a project chat and threads)
 This plugin is designed for this setting. Do these once, at the start:
 - **Shared files.** Put `family-research/` in the project's shared folder, so that every thread sees it.
-- **Memory.** Save the fact levels, the user's decisions, closed topics and requests awaiting an answer. Threads end, memory stays.
+- **What lasts.** Threads end, files stay. Keep the user's decisions, closed topics and requests awaiting an answer in `decisions.md` and `open-questions.md`, so that a new thread can continue from them.
 - **Project instructions.** Offer the text in [references/project-instructions.md](references/project-instructions.md), filled in with the user's choices. Pasted into the project's settings, it gives every new thread the same rules.
 - **Split the work by question, not by website.** Good threads: one per branch or question, one for letters to archives, one for the booklet. Only the booklet thread edits the booklet. Start with one or two threads, because each uses the plan's allowance.
 - **Reaching the archives.** Cloud threads open only sites that their environment allows, and many archives also refuse automated access. Check early which of the first sites open, and tell the user at once exactly which to allow in the environment's network settings, and for which to connect a browser on their computer, where they sign in and pass human checks themselves. The `research` skill has the steps. A site that did not open was not searched: log it that way.
@@ -57,7 +57,7 @@ The guides are in the `research` skill, under `references/regions/`:
 
 Usually you need the guide of the destination first, to find the exact town and the original name, and then the guide for Poland.
 
-If the family did not come from Poland, say so plainly: the method still works, but the archive lists do not fit. Offer to adapt the plugin with them, following `ADAPTING.md` in the plugin's folder.
+If the family did not come from Poland, say so plainly: the method still works, but the archive lists do not fit. Offer to go on with the method alone. First build a short guide for their region in `family-research/`, in the format of the Poland guide, from the archives' own websites, and mark every source "not tested" until a known record was found in it.
 
 ## 5. Show the plan and begin
 Show at most five first steps, cheapest and most promising first. Checking a key link from a relative's tree against its document often belongs here. Do not plan a search that the family has already done well. For each step say what it could reveal. Say what you need from the user (signing in somewhere, a photo of a document). Then start the first step that needs nothing from them, with the `research` skill.
