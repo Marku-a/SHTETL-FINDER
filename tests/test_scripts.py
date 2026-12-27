@@ -9,9 +9,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-SK = Path(__file__).resolve().parent.parent / "plugins/shtetl-finder/skills"
-for d in ("research", "gravestone", "booklet", "read-document", "family-knowledge"):
-    sys.path.insert(0, str(SK / d / "scripts"))
+SK = Path(__file__).resolve().parent.parent / "tools"
+sys.path.insert(0, str(SK))
 import build_booklet as bb  # noqa: E402
 import dates  # noqa: E402
 import gedcom  # noqa: E402
@@ -189,7 +188,7 @@ class Booklet(unittest.TestCase):
         f = self.d / "second.json"
         f.write_text("{}", encoding="utf-8")
         (self.d / "b.json").write_text(json.dumps(self.data), encoding="utf-8")
-        s = SK / "booklet/scripts/build_booklet.py"
+        s = SK / "build_booklet.py"
         r = subprocess.run([sys.executable, s, self.d / "b.json", f], capture_output=True)
         self.assertNotEqual(r.returncode, 0)
         self.assertEqual(f.read_text(encoding="utf-8"), "{}")
@@ -199,7 +198,7 @@ class Booklet(unittest.TestCase):
 
     def test_cli(self):
         (self.d / "b.json").write_text(json.dumps(self.data), encoding="utf-8")
-        s = SK / "booklet/scripts/build_booklet.py"
+        s = SK / "build_booklet.py"
         r = subprocess.run([sys.executable, s, self.d / "b.json", self.d / "o.html"], capture_output=True)
         self.assertEqual(r.returncode, 0, r.stderr)
 
@@ -347,7 +346,7 @@ class Gedcom(unittest.TestCase):
             raw = bytearray(Path(f"{d}/t.zip").read_bytes())
             raw[60:90] = bytes(30)
             Path(f"{d}/broken.zip").write_bytes(raw)
-            s = SK / "family-knowledge/scripts/gedcom.py"
+            s = SK / "gedcom.py"
 
             def run(*a):
                 return subprocess.run([sys.executable, s, *a], capture_output=True, text=True, encoding="utf-8")

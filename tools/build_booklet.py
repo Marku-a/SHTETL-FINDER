@@ -10,7 +10,7 @@ from pathlib import Path
 LEVELS = ("proven", "strong", "hypothesis", "family")
 BASES = ("document", "index", "published", "testimony")
 TYPES = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
-LOGO = Path(__file__).resolve().parent.parent / "assets" / "logo.png"
+LOGO = Path(__file__).resolve().parent / "assets" / "logo.png"
 RTL = ("he", "ar", "yi", "fa", "ur")
 LABELS = {
     "en": {"lang_name": "English", "proven": "Proven", "strong": "Strong hypothesis", "hypothesis": "Hypothesis",

@@ -15,8 +15,7 @@ Files to change:
 | `.claude-plugin/plugin.json` | Name and description, so that it is not confused with this one |
 | `skills/research/references/regions/poland-jewish.md` | Replace with a guide for the new origin |
 | `skills/research/references/finding-the-town.md` | Gazetteers and place names |
-| `skills/research/references/names-and-dates.md` | Alphabets, name sets, calendars |
-| `skills/research/scripts/names.py` | The `GROUPS` table of spelling swaps |
+| `skills/research/references/names-and-dates.md` | Alphabets, spelling swaps, name sets, calendars |
 | `skills/gravestone/` | Script, abbreviations and customs |
 | `skills/start/SKILL.md` and `skills/research/SKILL.md` | Links to the guides, and the descriptions at the top |
 

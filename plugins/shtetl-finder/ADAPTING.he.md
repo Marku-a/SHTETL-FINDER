@@ -17,8 +17,7 @@
 | <code dir="ltr">.claude-plugin/plugin.json</code> | השם והתיאור, כדי שלא יתבלבלו עם הפלאגין הזה |
 | <code dir="ltr">skills/research/references/regions/poland-jewish.md</code> | להחליף במדריך למקום החדש |
 | <code dir="ltr">skills/research/references/finding-the-town.md</code> | מאגרים של מקומות ושמות של מקומות |
-| <code dir="ltr">skills/research/references/names-and-dates.md</code> | אלפביתים, שמות ולוחות שנה |
-| <code dir="ltr">skills/research/scripts/names.py</code> | הטבלה <code dir="ltr">GROUPS</code>, שבה חילופי האיות |
+| <code dir="ltr">skills/research/references/names-and-dates.md</code> | אלפביתים, חילופי איות, שמות ולוחות שנה |
 | <code dir="ltr">skills/gravestone/</code> | הכתב, ראשי התיבות והמנהגים |
 | <code dir="ltr">skills/start/SKILL.md</code> ו-<code dir="ltr">skills/research/SKILL.md</code> | הקישורים למדריכים והתיאורים שבראש הקובץ |
 

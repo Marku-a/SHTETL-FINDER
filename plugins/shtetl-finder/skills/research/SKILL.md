@@ -66,12 +66,9 @@ Then tell the user the number of pages, the estimated tokens or usage, the odds 
 
 If they agree, read only the part that holds the name, keep a stopping point in the log, and calibrate first on a page where the name is known to appear. A quick reading finds the main people and misses witnesses, so say so.
 
-## Scripts
-- Spelling ideas: `python3 "${CLAUDE_PLUGIN_ROOT}/skills/research/scripts/names.py" SURNAME`
-- Julian to Gregorian: `python3 "${CLAUDE_PLUGIN_ROOT}/skills/research/scripts/dates.py" julian 1890-05-03`
-- Hebrew to Gregorian: `python3 "${CLAUDE_PLUGIN_ROOT}/skills/research/scripts/dates.py" hebrew 5650 Iyar 25`
-
-If a script path is not filled in, look for the script in the `scripts/` folder of the skill it belongs to. If scripts cannot run here, do the step by hand and say so.
+## Spellings and dates
+- Spelling ideas: the swaps and wildcards in [references/names-and-dates.md](references/names-and-dates.md).
+- Converting Julian and Hebrew dates: the section "Converting dates" there. Never convert a Hebrew date from memory.
 
 ## Reporting
 Lead with what was found and its level. Then: what it rests on, what speaks against it, and the one next step you recommend. Send news, not a list of everything you tried; that belongs in the log.

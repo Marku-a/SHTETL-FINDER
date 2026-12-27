@@ -26,12 +26,12 @@ Common parts: פ"נ or פ"ט (here lies), ב"ר or בר (son of), בת (daughter
 
 ## 3. The date
 Hebrew letters give the year, usually without the thousands: תר"ן is 650, which is 5650.
-`python3 "${CLAUDE_PLUGIN_ROOT}/skills/gravestone/scripts/stone.py" year "תר\"ן"`
-Convert the full date with `python3 "${CLAUDE_PLUGIN_ROOT}/skills/research/scripts/dates.py" hebrew 5650 Iyar 25`. The Hebrew day begins at the sunset before.
+Add up the letters: א to ט are 1 to 9, י to צ are 10 to 90 (י 10, כ 20, ל 30, מ 40, נ 50, ס 60, ע 70, פ 80, צ 90), ק 100, ר 200, ש 300, ת 400. Final letters count like the regular ones. 15 and 16 are written ט"ו and ט"ז. A ה before the hundreds stands for 5000. Letters may be reordered to make or avoid a word. Write the sum out, letter by letter.
+Convert the full date as described under "Converting dates" in the `research` skill's `references/names-and-dates.md`. The Hebrew day begins at the sunset before.
 
 **A worn letter in the date is not the end.** Work through the possibilities:
-1. Put `?` for every letter you are not sure of, also one that merely looks like another (ו ז י ן, ה ח ת, ד ר, ב כ). List what it can be: `stone.py options day "י?"`, or `options year "תרנ?"`. Strike out only what the photo rules out. A whole letter may also be gone, most often a thin י before a clear letter: a day that looks like ז can be יז or כז. Unless the photo shows smooth, undamaged stone there, run `options day "?ז"` too and keep those days in the list.
-2. Convert all that remain at once: `dates.py list --year 5654,5655 --month sivan --day 16,17`. If the stone names the weekday, add `--weekday thu`; it often leaves one date.
+1. Put `?` for every letter you are not sure of, also one that merely looks like another (ו ז י ן, ה ח ת, ד ר, ב כ). List every number it can be, by trying each letter in that place: a day "י?" can be 11 to 14 or 17 to 19, and a year "תרנ?" can be 5651 to 5659. Strike out only what the photo rules out. A whole letter may also be gone, most often a thin י before a clear letter: a day that looks like ז can be טז, יז or כז. Unless the photo shows smooth, undamaged stone there, keep 16, 17 and 27 in the list beside 7.
+2. Convert every combination of day, month and year that remains, and put them in one table with the weekday of each. If the stone names the weekday, strike out the rest; it often leaves one date.
 3. Compare with every other source: the cemetery database, a death record, a tree, an obituary. Say which reading each one supports.
 
 A match with another source makes that reading a strong hypothesis, not proof, and the source must not itself come from this stone. The shape of one worn letter, by itself, makes a hypothesis and no more. Open your answer with the short list, all readings side by side with what speaks for each. You may say which looks likelier, but a worn letter cannot rule the others out, so never write "1892 and not 1894" and do not put one year in a headline, a tree or a booklet without the others. Only a clearly visible stroke, or an independent document, removes a reading.
@@ -42,12 +42,10 @@ Verses on Ashkenazi stones often carry the name of the person. Check, in this or
 2. **First letters of the half lines**, when the poem is written in halves or columns.
 3. **The first word** of each line, and larger, dotted or decorated letters.
 4. **Last letters of the lines.**
-5. **A year in marked letters** (chronogram): add the values of the marked letters only, with `stone.py sum "..."`.
+5. **A year in marked letters** (chronogram): add the values of the marked letters only.
 6. **A verse or phrase chosen for the name**, or the name worked into the sentence.
 
-Run `python3 "${CLAUDE_PLUGIN_ROOT}/skills/gravestone/scripts/stone.py" acrostic stone.txt --names "אברהם,צבי,יעקב"`. List the names the family would expect: the person, both parts of a double name, the father, and Yiddish partners. It checks 1, 2 and 4 with worn letters left open.
-
-If a script path is not filled in, look for the script in the `scripts/` folder of the skill it belongs to. If scripts cannot run here, do the step by hand and say so.
+Write out the strings themselves: the first letter of every line, the first letter of every half line, and the last letter of every line, with `?` for each one you cannot read. Then list the names the family would expect: the person, both parts of a double name, the father, and Yiddish partners. Slide each name along each string and compare letter by letter. Treat final letters as regular ones, and count how many letters are clear and how many fell on a `?`. A name that fits only where most letters are `?` does not count.
 
 Then open the photo again and check every letter that the name needs, one by one. Knowing the name makes you see it, so ask what each letter looks like without the name.
 

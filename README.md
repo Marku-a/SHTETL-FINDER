@@ -54,7 +54,7 @@ It also works in a regular Claude chat, where everything runs in one conversatio
 ### If something does not work
 - **Claude does not use the plugin.** Start a new chat or thread, and name it: "with Shtetl Finder".
 - **An archive does not open.** Ask Claude which sites are blocked and what to do about each one. Usually you allow the site in the environment's settings, or connect a browser on your computer.
-- **A script does not run.** The scripts need Python 3, and marking documents also needs the Pillow package. Without them Claude does the same step by hand.
+- **Claude cannot draw on a document or build the page.** Turn on code execution in Claude's settings. Without it, Claude describes the places in words.
 - **The booklet does not open on your phone.** Ask for a private page (an artifact) or a PDF.
 
 Questions, mistakes and ideas: [open an issue on GitHub](https://github.com/Marku-a/SHTETL-FINDER/issues). Issues are public, so leave out family details. For a security problem, open an issue that only asks for a private contact, without the details.
@@ -128,7 +128,7 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 ### אם משהו לא עובד
 - **קלוד לא משתמש בפלאגין.** פותחים צ'אט או שרשור חדש וכותבים במפורש "עם Shtetl Finder".
 - **ארכיון לא נפתח.** שואלים את קלוד אילו אתרים חסומים ומה עושים עם כל אחד. בדרך כלל מתירים את האתר בהגדרות הסביבה, או מחברים דפדפן במחשב.
-- **סקריפט לא רץ.** הסקריפטים צריכים Python 3, וסימון מסמכים צריך גם את החבילה Pillow. בלעדיהם קלוד עושה את אותו צעד ידנית.
+- **קלוד לא מצליח לסמן על מסמך או לבנות את הספרון.** מפעילים בהגדרות של קלוד את הרצת הקוד. בלעדיה קלוד מתאר את המקומות במילים.
 - **הספרון לא נפתח בטלפון.** מבקשים דף פרטי (artifact) או PDF.
 
 שאלות, טעויות ורעיונות: [פותחים פנייה ב-GitHub](https://github.com/Marku-a/SHTETL-FINDER/issues). הפניות גלויות לכולם, אז לא כותבים בהן פרטים על המשפחה. על בעיית אבטחה פותחים פנייה שרק מבקשת דרך פרטית ליצור קשר, בלי הפרטים.
