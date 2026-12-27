@@ -53,7 +53,7 @@ Questions, mistakes and ideas: [open an issue on GitHub](https://github.com/Mark
 - **It uses your Claude plan.** Reading hundreds of scanned pages is expensive, so the plugin gives an estimate and waits for you first.
 - **Tested places**: Poland (Warsaw most of all), Israel and Canada. Advice for other destinations is general.
 - **There are no guarantees.** Many records were destroyed. Claude can misread old handwriting, so check important findings in the document itself.
-- **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. The full text is in [PRIVACY.md](PRIVACY.md).
+- **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. Full text: [Privacy](https://github.com/Marku-a/SHTETL-FINDER/blob/83ee02bc140608cbb57a29762f8de821ae63eed5/plugins/shtetl-finder/PRIVACY.md).
 
 From somewhere else? See [ADAPTING.md](ADAPTING.md).
 
