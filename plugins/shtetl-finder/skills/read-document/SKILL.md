@@ -14,6 +14,8 @@ Write what is there, line by line, in the original script and spelling. Mark dou
 
 Common traps: similar letters in Cyrillic and German handwriting; month names; numbers written as words (trust the words over a digit); grammar endings on names; the page's neighbouring record; a heading that began on the page before; set phrases and quotations that you know by heart, which the document may word differently.
 
+**The language follows the ruler, not the family.** Expect Russian with Hebrew in the Russian Empire, German or Polish in Galicia, Hungarian in the lands of Hungary, German in old handwriting (Kurrent) in Germany, Austria and Bohemia, French, Dutch or Italian in the civil records of France, Belgium, the Netherlands and Italy, and Ladino in Hebrew cursive (Solitreo) in Sephardic communities. If you cannot read a script reliably, as may happen with Kurrent, Solitreo or Ottoman Turkish, say so, give only what is certain, and suggest a reader of that script.
+
 ## 3. Extract the facts
 Type of record, number, place, date of event and date of registration, every person with role, age, trade, residence, parents and maiden names, witnesses, signatures, margin notes, stamps. Check arithmetic: age against birth year, Julian against Gregorian date.
 

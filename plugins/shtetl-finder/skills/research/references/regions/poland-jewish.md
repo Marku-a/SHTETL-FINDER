@@ -5,9 +5,9 @@ Based on real research done in December 2026, mostly on Warsaw and small towns n
 ## Know which Poland
 Records depend on who ruled the town.
 - **Russian Poland (Congress Kingdom: Warsaw, Łódź, Lublin, Kielce and around).** Civil records from 1808. Separate Jewish registers from 1826; before that, Jews appear in the general registers. Written as full paragraphs, in Polish until about 1868 and in Russian until the First World War.
-- **Galicia (Austrian: Kraków, Lwów and around).** Column tables, often in German or Polish. Many Jewish couples married only religiously, so children may appear under the mother's surname.
-- **Prussian lands (Poznań, Pomerania, Silesia).** German records.
-- **Eastern borderlands.** Today in Belarus, Ukraine or Lithuania. Their archives are separate.
+- **Galicia (Austrian: Kraków, Lwów and around).** Column tables, often in German or Polish. Many Jewish couples married only religiously, so children may appear under the mother's surname. East Galicia is now in Ukraine: see [europe/ukraine.md](europe/ukraine.md).
+- **Prussian lands (Poznań, Pomerania, Silesia).** German records. Read [europe/germany.md](europe/germany.md) as well: name lists of the 1830s, civil registration from 1874, and the registry in Berlin for lost eastern towns.
+- **Eastern borderlands.** Today in Belarus, Ukraine or Lithuania. Their archives are separate: see [europe.md](europe.md).
 
 ## What a paragraph record holds
 Number and place, date and hour, the person reporting with age, trade and residence, two witnesses, the mother with age and maiden name, the child's name, signatures. A marriage record adds both sets of parents. **Read the witnesses and signatures too**: a relative may appear only there, and no index shows it.

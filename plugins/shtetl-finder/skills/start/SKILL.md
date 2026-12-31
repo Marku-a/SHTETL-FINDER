@@ -1,10 +1,10 @@
 ---
 name: start
-description: Starts or resumes research into a family that came from Poland and moved to Israel or abroad. Use when someone wants to research their family history, ancestors, roots, shtetl or surname, or asks what this plugin does. Interviews them, brings in what the family already has, sets up the research files and picks the first searches.
+description: Starts or resumes research into a family that came from Poland or any other European country and moved to Israel or abroad. Use when someone wants to research their family history, ancestors, roots, shtetl or surname, or asks what this plugin does. Interviews them, brings in what the family already has, sets up the research files and picks the first searches.
 ---
 # Start a family roots project
 
-This plugin is built for families whose origin is in Poland, mainly Jewish families, who later moved to Israel or to another country. Speak the user's language throughout. They may know nothing about genealogy, so explain each term once, in a few words.
+This plugin is built for families whose origin is in Europe, mainly Jewish families, who later moved to Israel or to another country. It grew out of real research on a family from Poland, and Poland is still the part tested best. Speak the user's language throughout. They may know nothing about genealogy, so explain each term once, in a few words.
 
 **Any search, even one small lookup, needs the `research` skill loaded first**, also when it is only part of a larger request. It has the check of which sites open, the guide to the archives and the log. 
 
@@ -51,13 +51,14 @@ This plugin is designed for this setting. Do these once, at the start:
 
 ## 4. Choose the region guides
 The guides are in the `research` skill, under `references/regions/`:
-- `poland-jewish.md`: the origin. Warsaw in most detail. Tested in real research.
+- `poland-jewish.md`: the origin, Poland. Warsaw in most detail. Tested in real research.
+- `europe.md`: every other country in Europe. It shows which of today's countries an old paper means, and leads to a guide for each. Looked up, not yet tested on a real family. Say so once, simply.
 - `israel.md` and `canada.md`: where they went. Tested.
 - `other-destinations.md`: the United States, Britain, Argentina, France and everywhere else they went. General advice, not tested.
 
-Usually you need the guide of the destination first, to find the exact town and the original name, and then the guide for Poland.
+Usually you need the guide of the destination first, to find the exact town and the original name, and then the guide for the country of origin. Towns changed hands, so a family can need two.
 
-If the family did not come from Poland, say so plainly: the method still works, but the archive lists do not fit. Offer to go on with the method alone. First build a short guide for their region in `family-research/`, in the format of the Poland guide, from the archives' own websites, and mark every source "not tested" until a known record was found in it.
+If the family came from outside Europe, such as Morocco, Iraq or Yemen, say so plainly: the method still works, but the archive lists do not fit. Offer to go on with the method alone. First build a short guide for their region in `family-research/region-notes.md`, by the five questions at the end of `europe.md`, from the archives' own websites, and mark every source "not tested" until a known record was found in it.
 
 ## 5. Show the plan and begin
 Show at most five first steps, cheapest and most promising first. Checking a key link from a relative's tree against its document often belongs here. Do not plan a search that the family has already done well. For each step say what it could reveal. Say what you need from the user (signing in somewhere, a photo of a document). Then start the first step that needs nothing from them, with the `research` skill.

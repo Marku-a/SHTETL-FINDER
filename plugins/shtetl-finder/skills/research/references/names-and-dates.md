@@ -7,6 +7,10 @@ One person can appear under many names. Build the list before searching and keep
 - **Grammar endings.** In Polish and Russian records the ending changes with the case, so the same surname may end in -a, -y, -ę, -om, or have none.
 - **Neighbour letters.** cz/ch/tsch, sz/sh/sch, w/v, k/c, s/z, i/y/j, ks/x, u/ó, rz/ż.
 - **Older or shorter forms.** Before surnames settled, a family may appear under a patronymic or a shorter version of its name. Treat the link as a hypothesis until a record ties the two names together, for example by the same wife with the same maiden name at the same house.
+- **When surnames began** differs: Austria and its lands 1787, France and the Netherlands about 1808–1812, the German states 1809–1834, the Russian Empire by laws of 1804 and 1835, Congress Poland 1821. Before that, expect a patronymic. Sephardic and Italian families often had stable surnames for centuries. Treat these years as a guide and confirm them for the place.
+- **Naming after grandparents.** Ashkenazi families name after the dead. Many Sephardic and Italian families name after **living** grandparents, so a grandson with the same name says nothing about a death.
+- **Changed on purpose.** Hungarian (Weisz to Vajda), Estonian, English and Hebrew name changes. Look for a note in the margin of the birth entry.
+- **Endings by country.** Lithuanian -as, -ienė, -aitė; Latvian -s, -a; Czech and Slovak -ová; Hungarian -né for a wife, and the surname first. Take them off before searching elsewhere.
 - **Emigrants** often changed the surname slightly and took a new first name. Look for the old religious name on the gravestone, with the father's name.
 - **First names come in sets.** Jewish men often had a Hebrew name and a Yiddish partner, and records use either one or a pet form of either. Common sets: Aryeh, Yehuda = Leib, Lewek, Lejb; Dov = Ber, Berek; Tzvi, Naftali = Hirsh, Hersz; Ze'ev, Binyamin = Wolf; Menachem = Mendel; Ya'akov = Jankiel, Kopel; Yitzchak = Icek; Mordechai = Mordka, Motel; Asher = Anshel; Uri, Shraga = Fajwel. Women: Rivka = Rywka; Esther = Estera, Ester; Feigel, Fajga = Tzipora; Perl = Pnina, Perla. A set makes a match possible. It does not prove it.
 - **Double names split.** "Tzvi Hirsh" may be Hersz in one record and Tzvi on the stone. A child was often named after a grandparent who had already died, which gives a hint about the family and about a death date, not proof.
@@ -16,6 +20,7 @@ Wildcards beat "fuzzy" search, which some sites quietly cap. Replace one letter 
 
 ## Dates
 - **Two calendars.** In Russian Poland, records from the 1830s on usually show two dates, such as 3/15 May 1890: the first is Julian, the second Gregorian. Earlier civil records there normally use the Gregorian date alone. Imperial Russian papers may show the Julian date alone. Convert only a date that you know is Julian, and never convert the second date of a pair. The gap is 12 days in the 19th century and 13 from March 1900.
+- **When the civil calendar changed** from Julian to Gregorian: Russia February 1918, Bulgaria 1916, Romania 1919, Serbia 1919, Greece 1923. Austria, Hungary, Germany and western Europe were Gregorian throughout the 19th century. Ottoman papers use Hijri or fiscal (Rumi) years.
 - Hebrew dates begin at sunset. A death late in the evening carries the next Hebrew day.
 - Registration may come days, months or years after the birth. Keep "born" and "registered" apart.
 - Read month names in full. Similar-looking words, such as April and August in Cyrillic, get mixed up.

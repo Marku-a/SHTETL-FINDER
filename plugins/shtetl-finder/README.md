@@ -1,6 +1,6 @@
 # Shtetl Finder
 
-Research the roots of a family from Poland with Claude. For families that came from Poland, mainly Jewish families, and moved to Israel or abroad.
+Research the roots of a family from Europe with Claude. For families that came from Poland or any other country in Europe, mainly Jewish families, and moved to Israel or abroad.
 
 You add the plugin and it asks you about your family: names, places, what you already have at home. If someone in the family has already done research, you can bring in all of it, and it becomes your family's knowledge base: sorted, with its source, and with conflicts marked. It stays in your own project. Then Claude searches archives and databases, compares what it finds, tells you what is proven and what is only a hypothesis, and can build a family booklet in which every document is shown, translated and explained.
 
@@ -41,7 +41,8 @@ Questions, mistakes and ideas: [open an issue on GitHub](https://github.com/Mark
 ## Good to know
 - **Not every site opens for Claude.** Many archives block automated access, and a project's cloud threads reach only the sites that its environment allows. You decide which more to allow, or let Claude work through a browser on your computer. You sign in and pass human checks yourself.
 - **It uses your Claude plan.** Reading hundreds of scanned pages is expensive, so the plugin gives an estimate and waits for you first.
-- **Tested places**: Poland (Warsaw most of all), Israel and Canada. Advice for other destinations is general.
+- **Tested places**: Poland (Warsaw most of all), Israel and Canada. The guides for the rest of Europe list each country's archives, looked up in December 2026, and mark what was checked and what was not. They have not been tried on a real family yet. Advice for destinations outside Europe is general.
+- **Some archives open only from certain countries.** The plugin has no VPN. It tells you when one may help, and you decide.
 - **There are no guarantees.** Many records were destroyed. Claude can misread old handwriting, so check important findings in the document itself.
 - **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. Full text: [Privacy](PRIVACY.md).
 
