@@ -11,7 +11,7 @@ Austria to 1918, Czechoslovakia, the German-occupied Protectorate 1939–1945 (t
 - 1793 census of Jews in Bohemia. [unchecked]
 - Prague police registration sheets, 1850–1918, with birth dates and whole families. [checked that they are online]
 
-- **After 1945**: many survivors from Transcarpathia, Slovakia and Poland settled for a few years in the borderlands (Karlovy Vary, Teplice, Ústí, Liberec, Děčín) and left in 1948–1949 or later. Court declarations of death of 1946–1950, name changes and papers for citizenship are in the National Archives in Prague. [reported] Marriages and births of those years are at the town's registry office, for family only. Ask also the district archive for residence lists, and the Jewish community in the town or in Prague. [unchecked]
+- **After 1945**: many survivors from Transcarpathia, Slovakia and Poland settled for a few years in the borderlands (Karlovy Vary, Teplice, Ústí, Liberec, Děčín) and left in 1948–1949 or later. Court declarations of death of 1946–1950, name changes and papers for citizenship are in the National Archives in Prague. [reported] Marriages and births of those years are at the town's registry office. By the periods below, marriages of the late 1940s are already open to anyone, and births are not. Ask also the district archive for residence lists, and the Jewish community in the town or in Prague. [unchecked]
 
 ## Sources, in a good order
 | Source | What for | Access |

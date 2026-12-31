@@ -19,7 +19,7 @@ When the town is known, look up who ruled it in each period, and open [regions/e
 The town that a family remembers may be only a stop after 1945: a displaced persons' camp in Germany, a town in Lower Silesia, or one in the Czech borderlands. Signs of it: the family has no trace there before the war, the parents married or the eldest child was born there in 1945–1949, or the German inhabitants had just been driven out.
 
 Write the three towns separately, and search each one in its own sources:
-1. **After the war**: marriage and births at the registry office (closed, so family only), survivors' lists, the files of the Joint (JDC) and Arolsen, the local Jewish community.
+1. **After the war**: marriage and births at the registry office. A marriage of the late 1940s may already be open to all, as in Czechia after 75 years, while births are still for family only. The marriage entry can name both sets of parents and the birthplaces, so ask for it first. Also survivors' lists, the files of the Joint (JDC) and Arolsen, the local Jewish community.
 2. **Before the war**: the birthplace on the marriage or immigration paper, a gravestone or an identity card. Pages of Testimony that the survivor signed often name it, with the parents. This is the town whose archives hold the earlier generations.
 3. **The destination**: arrival list, citizenship file, telephone directory, gravestone with the father's name.
 
