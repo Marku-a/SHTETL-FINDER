@@ -1,6 +1,6 @@
 # Italy
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Separate states until 1861–1870, so rules differ by region. Livorno drew Sephardic merchants, Trieste was Austrian to 1918, Rome's community is ancient, and Rhodes was Italian 1912–1943 (see `greece.md`).

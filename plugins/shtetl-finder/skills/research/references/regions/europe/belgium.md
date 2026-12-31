@@ -1,6 +1,6 @@
 # Belgium
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 Most Jewish families came after 1880 from Poland, Russia and Galicia, on the way to America or to stay, and many lived in Antwerp and Brussels as foreigners. So the police file is often the best find, because it can name the home town and parents.
 

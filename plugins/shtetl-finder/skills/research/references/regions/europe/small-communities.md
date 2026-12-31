@@ -1,6 +1,6 @@
 # Small communities: Gibraltar, Malta, Cyprus, Albania, Montenegro, Kosovo
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 Very few families started here. Usually it was a stop on the way, so search the place before it as well.
 

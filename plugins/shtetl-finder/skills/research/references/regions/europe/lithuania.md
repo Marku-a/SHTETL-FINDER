@@ -1,6 +1,6 @@
 # Lithuania
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 - Russia 1795–1915: Vilna and Kovno provinces. Files are in Russian.

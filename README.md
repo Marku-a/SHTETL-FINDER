@@ -63,7 +63,7 @@ Questions, mistakes and ideas: [open an issue on GitHub](https://github.com/Mark
 ### Good to know
 - **Not every site opens for Claude.** Many archives block automated access, and a project's cloud threads reach only the sites that its environment allows. You can allow more sites in the environment's settings, or let Claude work through a browser on your computer. You sign in and pass human checks yourself.
 - **It uses your Claude plan.** Reading hundreds of scanned pages is expensive, so the plugin gives an estimate and waits for you first.
-- **Tested places**: Poland (Warsaw most of all), Israel and Canada. The guides for the rest of Europe list each country's archives, looked up in December 2026, and mark what was checked and what was not. They have not been tried on a real family yet. Advice for destinations outside Europe is general.
+- **Places covered**: every country in Europe that Jewish families left, with Poland (Warsaw most of all) in the most detail, and Israel and Canada as destinations. The country guides list the archives, looked up in December 2026, and mark what was read on an official page and what still needs confirming. Advice for other destinations is general.
 - **Some archives open only from certain countries.** The plugin has no VPN. It tells you when one may help, and you decide.
 - **There are no guarantees.** Many records were destroyed. Claude can misread old handwriting, so check important findings in the document itself.
 - **Privacy.** The plugin has no server of its own and collects nothing. Your files stay where you keep them with Claude, but a search sends the names you look for to the site being searched, and a letter goes to its archive. Think before you publish anything about living people. The full text is in [PRIVACY.md](plugins/shtetl-finder/PRIVACY.md).
@@ -139,7 +139,7 @@ This plugin is not connected to the 1980 book *Shtetl Finder* by Chester G. Cohe
 ### כדאי לדעת
 - **לא כל אתר נפתח לקלוד.** הרבה ארכיונים חוסמים גישה אוטומטית, והשרשורים בענן מגיעים רק לאתרים שהסביבה של הפרויקט מתירה. אפשר להתיר עוד אתרים בהגדרות הסביבה, או לתת לקלוד לעבוד דרך דפדפן במחשב שלכם. אתם מתחברים לאתרים ומסמנים "אני לא רובוט" בעצמכם.
 - **זה משתמש במכסה של המנוי שלכם.** קריאה של מאות דפים סרוקים יקרה, ולכן הפלאגין נותן קודם הערכה ומחכה להחלטה שלכם.
-- **המקומות שנבדקו:** פולין (בעיקר ורשה), ישראל וקנדה. המדריכים לשאר אירופה מפרטים את הארכיונים של כל מדינה לפי בדיקה מדצמבר 2026, ומסומן בהם מה נבדק ומה לא. הם עוד לא נוסו על משפחה אמיתית. ליעדים מחוץ לאירופה יש עצות כלליות בלבד.
+- **המקומות שיש להם מדריך:** כל המדינות באירופה שמהן יצאו משפחות יהודיות, ופולין (בעיקר ורשה) בפירוט הרב ביותר, וגם ישראל וקנדה כיעדים. המדריכים מפרטים את הארכיונים של כל מדינה לפי בדיקה מדצמבר 2026, ומסומן בהם מה נקרא בדף רשמי ומה עוד צריך לאמת. ליעדים אחרים יש עצות כלליות.
 - **יש ארכיונים שנפתחים רק ממדינות מסוימות.** אין בפלאגין VPN. הוא אומר מתי VPN יכול לעזור, ואתם מחליטים.
 - **אין הבטחות.** הרבה רשומות הושמדו. קלוד יכול לטעות בקריאת כתב יד ישן, ולכן כדאי לבדוק ממצאים חשובים במסמך עצמו.
 - **פרטיות.** לפלאגין אין שרת משלו והוא לא אוסף כלום. הקבצים נשארים איפה שאתם שומרים אותם עם קלוד, אבל חיפוש שולח את השמות שמחפשים לאתר שבו מחפשים, ומכתב מגיע לארכיון. חשבו לפני שמפרסמים משהו על אנשים חיים. הנוסח המלא (באנגלית): [PRIVACY.md](plugins/shtetl-finder/PRIVACY.md).

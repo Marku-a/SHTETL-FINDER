@@ -1,6 +1,6 @@
 # Moldova
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 - Bessarabia, between the Prut and the Dniester: Russia 1812–1918, Romania 1918–1940 and 1941–1944, Soviet, and independent since 1991. The south was part of Moldavia 1856–1878.

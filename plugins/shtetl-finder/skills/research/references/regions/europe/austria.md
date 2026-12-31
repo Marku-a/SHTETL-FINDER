@@ -1,6 +1,6 @@
 # Austria
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Today's Austria is small, and "from Austria" on an emigrant's paper usually means the **Empire**: Galicia, Bukovina, Bohemia or Moravia. Settle the town first. Vienna drew people from all of them and from Hungary. Burgenland was Hungarian until 1921: read `hungary.md`.

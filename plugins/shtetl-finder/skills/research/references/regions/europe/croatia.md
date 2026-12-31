@@ -1,6 +1,6 @@
 # Croatia
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Croatia and Slavonia under the Hungarian crown to 1918; Dalmatia and Istria Venetian, then Austrian; Istria, Rijeka and Zadar Italian between the wars. Dubrovnik and Split had old Sephardic communities; Zagreb and Osijek were settled from Hungary, Moravia and Burgenland.

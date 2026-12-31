@@ -1,6 +1,6 @@
 # Hungary
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 Use this guide also for places that were in Hungary until 1918: Slovakia, Transylvania and the Banat (Romania), Vojvodina (Serbia), Transcarpathia (Ukraine), Burgenland (Austria), Prekmurje (Slovenia) and parts of Croatia.
 

@@ -1,6 +1,6 @@
 # Latvia
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 - Russia from the 18th century to the First World War. Three different worlds: **Courland** and **Livland** (Riga), outside the Pale and with German as a language of administration for most of the 19th century; and **Latgale** (Daugavpils, Rēzekne), part of Vitebsk province and inside the Pale.

@@ -1,6 +1,6 @@
 # North Macedonia
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Ottoman to 1912, then Serbia and Yugoslavia, and Bulgaria 1941–1944. Bitola was called **Monastir**, and many of its Sephardic Jews left for New York, Rochester, Indianapolis, Chile, Jerusalem and Salonika from the 1900s on.

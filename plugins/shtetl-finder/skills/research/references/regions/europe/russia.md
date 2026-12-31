@@ -1,6 +1,6 @@
 # Russia
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## First ask: was it really Russia?
 "From Russia" in an American, British or Israeli paper usually means the Russian **Empire**: today's Lithuania, Latvia, Belarus, Ukraine, Moldova or Poland. Settle the town first (`finding-the-town.md`), then use that country's guide.

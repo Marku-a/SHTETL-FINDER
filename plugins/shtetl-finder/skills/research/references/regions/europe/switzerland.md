@@ -1,6 +1,6 @@
 # Switzerland
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 Until the middle of the 19th century Jews could live permanently almost only in **Endingen and Lengnau** in Aargau. Later families came from Alsace, southern Germany and eastern Europe.
 

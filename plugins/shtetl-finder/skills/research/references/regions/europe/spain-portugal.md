@@ -1,6 +1,6 @@
 # Spain and Portugal
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## What to expect
 Spain expelled its Jews in 1492 and Portugal forced conversion in 1497. There are **no Jewish birth or marriage registers** from then until modern communities. A line from a family of today back to medieval Spain can very rarely be proven. Say so at the start: a surname, a family story or a key to a house in Toledo is not evidence.

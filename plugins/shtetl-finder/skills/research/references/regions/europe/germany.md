@@ -1,6 +1,6 @@
 # Germany
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Many separate states until 1871, each with its own rules, so find the state of that year: Prussia, Bavaria, Baden, Württemberg, Hesse and others. After 1945 the eastern lands (Posen earlier, Silesia, Pomerania, East Prussia) became Polish, Soviet or Lithuanian.

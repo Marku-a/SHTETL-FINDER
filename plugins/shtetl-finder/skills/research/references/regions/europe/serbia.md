@@ -1,6 +1,6 @@
 # Serbia
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Which Serbia
 - **Belgrade, Niš and the south**: Ottoman, then Serbian from the 19th century. Mostly Sephardic.

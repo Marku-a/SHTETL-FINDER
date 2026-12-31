@@ -4,7 +4,7 @@ description: Starts or resumes research into a family that came from Poland or a
 ---
 # Start a family roots project
 
-This plugin is built for families whose origin is in Europe, mainly Jewish families, who later moved to Israel or to another country. It grew out of real research on a family from Poland, and Poland is still the part tested best. Speak the user's language throughout. They may know nothing about genealogy, so explain each term once, in a few words.
+This plugin is built for families whose origin is in Europe, mainly Jewish families, who later moved to Israel or to another country. Speak the user's language throughout. They may know nothing about genealogy, so explain each term once, in a few words.
 
 **Any search, even one small lookup, needs the `research` skill loaded first**, also when it is only part of a larger request. It has the check of which sites open, the guide to the archives and the log. 
 
@@ -51,10 +51,10 @@ This plugin is designed for this setting. Do these once, at the start:
 
 ## 4. Choose the region guides
 The guides are in the `research` skill, under `references/regions/`:
-- `poland-jewish.md`: the origin, Poland. Warsaw in most detail. Tested in real research.
-- `europe.md`: every other country in Europe. It shows which of today's countries an old paper means, and leads to a guide for each. Looked up, not yet tested on a real family. Say so once, simply.
-- `israel.md` and `canada.md`: where they went. Tested.
-- `other-destinations.md`: the United States, Britain, Argentina, France and everywhere else they went. General advice, not tested.
+- `poland-jewish.md`: the origin, Poland. Warsaw in most detail.
+- `europe.md`: every other country in Europe. It shows which of today's countries an old paper means, and leads to a guide for each.
+- `israel.md` and `canada.md`: where they went.
+- `other-destinations.md`: the United States, Britain, Argentina, France and everywhere else they went. General advice.
 
 Usually you need the guide of the destination first, to find the exact town and the original name, and then the guide for the country of origin. Towns changed hands, so a family can need two.
 

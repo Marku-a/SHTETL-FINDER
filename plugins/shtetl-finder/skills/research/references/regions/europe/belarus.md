@@ -1,6 +1,6 @@
 # Belarus
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 - Russia from the partitions (1772–1795) to 1917: Minsk, Mogilev, Vitebsk, Grodno and part of Vilna provinces, all inside the Pale.

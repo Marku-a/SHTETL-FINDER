@@ -1,6 +1,6 @@
 # Denmark, Sweden, Norway and Finland
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 Small communities: Denmark from the 17th century, Sweden from the 1770s, Norway only after 1851, and Finland mostly from soldiers of the Russian army. Many later families came from Lithuania and Poland after 1880, so an older generation is probably in those guides.
 

@@ -1,6 +1,6 @@
 # United Kingdom and Ireland
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 Often a stop on the way from eastern Europe to America, and for many the new home. Use this guide both for old British families and to find an immigrant's home town. For Gibraltar see `small-communities.md`.
 

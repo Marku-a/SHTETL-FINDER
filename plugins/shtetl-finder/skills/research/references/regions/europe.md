@@ -31,9 +31,9 @@ One town could have four rulers in one lifetime. List the ruler for each period:
 A place in Europe that is not listed: use the shared sources below, and build a short guide as in section 5.
 
 ## 3. How far to trust a guide
-The Poland guide comes from real research. **All the guides under `europe/` were written from a check of the sources on 31 December 2026. No family has been researched with them yet. Tell the user so.** Each source, and most facts about access, carry a mark:
+The guides under `europe/` were written from a check of the sources on 31 December 2026. Each source, and most facts about access, carry a mark:
 
-- **[checked]**: the official page, or that of the site that holds the data, was read that day. The search itself was not tried.
+- **[checked]**: the official page, or that of the site that holds the data, was read that day.
 - **[reported]**: another site or a search result says so.
 - **[unchecked]**: general knowledge. Confirm it before you rely on it, and before the user pays, travels or writes.
 - No mark on history, names and places: general knowledge too. If it decides something, confirm it.

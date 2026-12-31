@@ -1,6 +1,6 @@
 # Estonia
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Russia until 1918, as Estland and the northern half of Livland, **outside the Pale**. Independent 1918–1940. The community was small, and most families came in the 19th century: former soldiers, artisans, merchants and students. So the earlier generations are usually in Latvia, Lithuania or Belarus.

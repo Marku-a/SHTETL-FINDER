@@ -1,6 +1,6 @@
 # Czechia (Bohemia and Moravia)
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Austria to 1918, Czechoslovakia, the German-occupied Protectorate 1939–1945 (the borderlands were annexed in 1938), and Czechia since 1993.

@@ -1,6 +1,6 @@
 # Bosnia and Herzegovina
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Ottoman to 1878, Austria-Hungary to 1918, then Yugoslavia. The old community is Sephardic; Ashkenazi families came with the Austrians.

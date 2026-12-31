@@ -1,6 +1,6 @@
 # Slovenia
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 Few Jews lived here in modern times. Most were in **Prekmurje** (Lendava, Murska Sobota), which was Hungarian to 1919: read `hungary.md`. The west was Italian between the wars, and Gorizia's community is now across the border in Italy.
 

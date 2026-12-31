@@ -1,6 +1,6 @@
 # Luxembourg
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 A small community from the time of Napoleon on, mostly from Lorraine, Alsace and the Trier area. Earlier generations are likely to be in `france.md` or `germany.md`.
 

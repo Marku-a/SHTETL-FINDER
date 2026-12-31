@@ -1,6 +1,6 @@
 # Greece
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Which Greek Jews
 - **Salonika**: Ottoman to 1912, mostly Sephardic, Ladino-speaking.

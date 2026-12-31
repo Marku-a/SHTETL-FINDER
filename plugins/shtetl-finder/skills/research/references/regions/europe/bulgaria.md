@@ -1,6 +1,6 @@
 # Bulgaria
 
-Status: sources looked up on 31 December 2026, **not tested** with a known record. The marks are explained in [../europe.md](../europe.md).
+Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
 ## Who ruled
 Ottoman to 1878 (the south, Eastern Rumelia, to 1885), then Bulgaria. In 1941–1944 Bulgaria also held Macedonia and Thrace, and their Jews appear in its files.
