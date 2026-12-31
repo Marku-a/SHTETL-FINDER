@@ -5,9 +5,9 @@ Based on real research done in December 2026, mostly on Warsaw and small towns n
 ## Know which Poland
 Records depend on who ruled the town.
 - **Russian Poland (Congress Kingdom: Warsaw, Łódź, Lublin, Kielce and around).** Civil records from 1808. Separate Jewish registers from 1826; before that, Jews appear in the general registers. Written as full paragraphs, in Polish until about 1868 and in Russian until the First World War.
-- **Galicia (Austrian: Kraków, Lwów and around).** Column tables, often in German or Polish. Many Jewish couples married only religiously, so children may appear under the mother's surname.
-- **Prussian lands (Poznań, Pomerania, Silesia).** German records.
-- **Eastern borderlands.** Today in Belarus, Ukraine or Lithuania. Their archives are separate.
+- **Galicia (Austrian: Kraków, Lwów and around).** Column tables, often in German or Polish. Many Jewish couples married only religiously, so children may appear under the mother's surname. East Galicia is now in Ukraine: see [europe/ukraine.md](europe/ukraine.md).
+- **Prussian lands (Poznań, Pomerania, Silesia).** German records. Read [europe/germany.md](europe/germany.md) as well: name lists of the 1830s, civil registration from 1874, and the registry in Berlin for lost eastern towns.
+- **Eastern borderlands.** Today in Belarus, Ukraine or Lithuania. Their archives are separate: see [europe.md](europe.md).
 
 ## What a paragraph record holds
 Number and place, date and hour, the person reporting with age, trade and residence, two witnesses, the mother with age and maiden name, the child's name, signatures. A marriage record adds both sets of parents. **Read the witnesses and signatures too**: a relative may appear only there, and no index shows it.
@@ -27,7 +27,7 @@ Number and place, date and hour, the person reporting with age, trade and reside
 | National Library of Israel newspapers (JPress) | Hebrew, Yiddish and Polish-language Jewish press | Free, with rate limits. Search in Yiddish and Hebrew letters |
 | Foundation for Documentation of Jewish Cemeteries, cemetery.jewish.org.pl | Gravestones, among them Okopowa Street in Warsaw | Free. On 26 December 2026 its name search returned "Invalid CSRF token" in every browser, while the pages of single graves (`/id_<number>/info/`) opened. Try the search once. If it still fails, look for the grave page through a web search for the name with the site's address, or in the footnotes of articles, or write to the foundation. The photos belong to it; ask before publishing |
 | Yad Vashem names database, yadvashem.org | Pages of Testimony, written by relatives | Free. Note who submitted the page |
-| Arolsen Archives, arolsen-archives.org | Persecution and displaced persons files | Free search |
+| Arolsen Archives, arolsen-archives.org | Persecution and displaced persons files | Free search, after the user accepts its terms. How to search it: [europe.md](europe.md), section 4 |
 | Virtual Shtetl, sztetl.org.pl | Town history and photos | Free. Check reuse rights |
 
 Also: the Jewish Historical Institute in Warsaw (jhi.pl), town memorial books, Holocaust testimonies in the USC Shoah Foundation archive (search by town as well as by surname), and the Polish State Archives' own search service, on request.

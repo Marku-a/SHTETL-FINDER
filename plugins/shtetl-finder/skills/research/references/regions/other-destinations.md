@@ -1,9 +1,9 @@
-# From Poland to any other country
+# From Europe to any other country
 
-The guides for Israel and Canada are tested. For other destinations this is general advice, **not tested by us**. Tell the user so.
+Israel and Canada have their own guides. For other destinations this is general advice. Tell the user so.
 
 ## What the arrival side should give you
-1. **The exact home town.** Without it a search in Poland rarely succeeds.
+1. **The exact home town.** Without it a search in the old country rarely succeeds.
 2. **The name before it changed**, and the Hebrew name with the father's name.
 3. **Year and route**, relatives who came earlier, and relatives left behind.
 

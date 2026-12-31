@@ -14,4 +14,6 @@ description: Drafts a request to an archive, civil registry office, cemetery or 
 
 When an answer arrives: translate all of it, separate what they found from what they did not check, compare with the files, update the levels, and draft a reply only if one is needed. "We hold no such record" is not proof that the event did not happen.
 
+The guide of the country, through `europe.md` in the `research` skill, says who holds what. Its fees and periods may be out of date, so read the office's own page first. Where a war or sanctions apply, tell the user before they pay or travel, and never suggest a way around sanctions.
+
 Polish opening that works well: "Dzień dobry, zwracam się z uprzejmą prośbą o odszukanie aktu ...", and for the price: "Proszę o informację o kosztach przed rozpoczęciem poszukiwań płatnych."
