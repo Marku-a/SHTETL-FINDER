@@ -29,6 +29,7 @@ The south of old Máramaros, with Sighet, is in Romania: see `romania.md`.
 | Hungaricana | The 1921 forms of a town that is not indexed yet: browse by district and village | [checked that the scans are there] |
 | Genealogy Indexer | 1930 directory of Carpathian Ruthenia: names, trades, towns | Free [checked] |
 | Yad Vashem names database | Families of 1944, through pages written by survivors. Search the submitters too: see `../europe.md` | Free [checked] |
+| Arolsen Archives, collection 3.1.1.3, file 647000 | List of deportees who returned to Subcarpathia, 145 pages, **with the mother's name** and birth year | Try misspelled surnames. See the notes on Arolsen in `../europe.md` [checked] |
 | FamilySearch | Some registers | [unchecked] |
 | State Archive of Zakarpattia, Uzhhorod and Berehove | The original books, passports, school and court files | Official address not found. Write in Ukrainian, and see the war note in `ukraine.md` [reported] |
 

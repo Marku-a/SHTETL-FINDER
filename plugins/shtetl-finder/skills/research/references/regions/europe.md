@@ -46,19 +46,28 @@ Prices, closure periods and addresses change most. Read them again on the offici
 | Source | What for | Access |
 |---|---|---|
 | JewishGen, jewishgen.org | Indexes by country, cemetery registry (JOWBR), town pages, family finder, yizkor books | Rebuilt in October 2026, so older instructions for its search may be wrong. An account is needed to see results. Combining several fields is for donors [checked]. See the notes below |
-| FamilySearch, familysearch.org | Films and scans of registers | Free account. Search its catalogue by **town**, not only by surname, since many books have no index. Some images open only at its centers [checked for this last point] |
+| FamilySearch, familysearch.org | Films and scans of registers | Free account. Search its catalogue by **town**, not only by surname, since many books have no index. A search by surname and country tends to bring up mostly American records, so for a family that went to Israel it is seldom the first stop. Some images open only at its centers [checked for this last point] |
 | Yerusha, yerusha.eu | Which archive holds Jewish papers of a town: about 13,000 descriptions from 27 countries | Collections, not names [checked] |
 | EHRI portal, portal.ehri-project.eu | The same for the Holocaust period | Collections, not names. Refuses automated visits, so use a browser [checked] |
 | Central Archives for the History of the Jewish People, Jerusalem | Community books and copies from all over Europe | Catalogue through the National Library of Israel; it searches descriptions, not names. Originals in the reading room [checked] |
 | Routes to Roots, rtrfoundation.org | Which records survive by town: Ukraine, Belarus, Moldova, Lithuania, Poland | [reported] |
 | Yad Vashem names database | Pages of Testimony by relatives, with parents and birthplace | Free [checked]. See the notes below |
 | JDC names database, names.archives.jdc.org | Over 700,000 names from the files of the Joint: refugees, survivors, emigrants | Type into its own form and tick the exact match; a link with the name in it does not run the search [checked] |
-| Arolsen Archives | Persecution and displaced persons | Free search. When we tried, it returned errors or nothing even through its form, so do not log that as "no results". Try another day, or send the archive's own request form [checked] |
+| Arolsen Archives, collections.arolsen-archives.org | Persecution, displaced persons, and inquiries by survivors after the war | Free. The user first accepts its terms window [checked]. See the notes below |
 | National Library of Israel newspapers | Hebrew, Yiddish, Ladino and other Jewish newspapers | Free, with rate limits |
 | Genealogy Indexer | Over 3,700 directories, mostly central and eastern Europe, and yizkor books. Among them the 1930 directory of Carpathian Ruthenia, Polish and Lithuanian telephone books of 1939, and the 1965 telephone directory of Israel with street addresses | Free [checked] |
 | Gravestone surveys: JOWBR, and ESJF for eastern Europe | Stones; ESJF maps the cemeteries, and we saw no names in it | [checked for ESJF] |
 
 **JewishGen: how to search without a donation.** Put one surname in one field, choose the country's collection, and go through the list of results page by page. Two words in "Any Field" returned nothing for a record that we knew was there, so an empty result of that kind means nothing. [checked]
+
+**JewishGen Holocaust Database.** It has a search page of its own, where surname and first name together work without a donation. It includes cards from inquiries to Arolsen, with birthplace and parents. Transcriptions there may be marked as waiting for review, so treat them as an index and look for the original. [checked]
+
+**Arolsen Archives: how to search.**
+1. **Terms first.** A window with terms of use hides the results until it is accepted. The user reads and accepts it personally. Ask for that at the start, together with the sign-ins. Without it an empty screen means nothing. "Service unavailable" comes and goes: reload.
+2. Search the surname with every first name the person used, **including the Hebrew one from Israel**. Misspelled surnames are common there, so try near spellings.
+3. **Inquiry files (T/D numbers)**, many from the 1950s, can give an exact birth date, maiden name and other names used. The next number may be the husband's or wife's, so look at the neighbours.
+4. The pages of such a file may not be shown online. Then write to the archive with the T/D number.
+5. Many names stand only in lists. Open the list and read its heading, date and columns. [checked]
 
 **Yad Vashem: search both sides.**
 1. Search the family as **victims**, by surname and town.
