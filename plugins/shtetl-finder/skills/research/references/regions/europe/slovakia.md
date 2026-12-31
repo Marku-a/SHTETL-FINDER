@@ -8,6 +8,7 @@ Hungary to 1918, so read `hungary.md` first: same registers, language and names.
 ## Records
 - Community registers mostly from the middle of the 19th century, in German and Hungarian; civil registration from October 1895. [unchecked]
 - 1848 census of Jews for part of the counties. [unchecked]
+- 1930 census: a JewishGen index of the Jewish entries, with birth dates, birthplaces and maiden names, from the forms in the Slovak National Archive. It is still growing. [checked]
 - Lists and files on property and deportation, 1939–1945, in the Slovak National Archive. [unchecked]
 
 ## Sources, in a good order

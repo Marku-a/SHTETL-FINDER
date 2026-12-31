@@ -11,7 +11,8 @@ Based on real research done in December 2026. If a site differs, trust the site.
 | IGRA, genealogy.org.il | Voter lists, marriages, notices, many small databases | Free registration for basic search; some details for members |
 | Central Zionist Archives, zionistarchives.org.il | Immigrant card index and ship lists | Cards are not searchable online; the family can write and ask. Get the price first |
 | National Library newspapers, nli.org.il | Death and wedding notices, legal and business notices | Free, with rate limits |
-| Burial societies and gravestone sites | Father's name on the stone | Usually free |
+| Telephone directory of 1965, in Genealogy Indexer | Street address, and namesakes in the same town | Free. It is a directory of living people of that time, so share only what the family needs |
+| Burial societies and gravestone sites, such as gravez.me | Father's name on the stone | Usually free; gravez.me opened without an account |
 
 ## Lessons
 - **Read the heading of a list.** Arrivals were listed as immigrants, tourists or returning residents, and the heading may be on the page before. A tourist entry shows an arrival, not a proven immigration.

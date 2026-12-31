@@ -2,7 +2,7 @@
 
 Sources looked up on 31 December 2026. The marks are explained in [../europe.md](../europe.md).
 
-Use this guide also for places that were in Hungary until 1918: Slovakia, Transylvania and the Banat (Romania), Vojvodina (Serbia), Transcarpathia (Ukraine), Burgenland (Austria), Prekmurje (Slovenia) and parts of Croatia.
+Use this guide also for places that were in Hungary until 1918: Slovakia, Transylvania and the Banat (Romania), Vojvodina (Serbia), Transcarpathia (Ukraine, with its own guide in `transcarpathia.md`), Burgenland (Austria), Prekmurje (Slovenia) and parts of Croatia.
 
 ## Records
 - 1848 census of Jews: households, ages, birthplaces. It survives for 23 counties and 15 cities. [checked]

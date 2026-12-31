@@ -11,6 +11,8 @@ Austria to 1918, Czechoslovakia, the German-occupied Protectorate 1939–1945 (t
 - 1793 census of Jews in Bohemia. [unchecked]
 - Prague police registration sheets, 1850–1918, with birth dates and whole families. [checked that they are online]
 
+- **After 1945**: many survivors from Transcarpathia, Slovakia and Poland settled for a few years in the borderlands (Karlovy Vary, Teplice, Ústí, Liberec, Děčín) and left in 1948–1949 or later. Court declarations of death of 1946–1950, name changes and papers for citizenship are in the National Archives in Prague. [reported] Marriages and births of those years are at the town's registry office, for family only. Ask also the district archive for residence lists, and the Jewish community in the town or in Prague. [unchecked]
+
 ## Sources, in a good order
 | Source | What for | Access |
 |---|---|---|
@@ -22,7 +24,9 @@ Austria to 1918, Czechoslovakia, the German-occupied Protectorate 1939–1945 (t
 | Terezín Initiative database, holocaust.cz | Victims, with scans of documents | [unchecked] |
 
 ## Privacy and where to write
-Anyone may see births after 100 years, marriages after 75 and deaths after 30, with no proof of kinship. The office charges a small fee per entry and per hour of search. [checked] Write in Czech.
+- **At the registry office** (matriční úřad), anyone may see an entry once enough years have passed since **that entry**: 100 for births, 75 for marriages, 30 for deaths. No proof of kinship is needed. There is a small fee per entry and per hour of search. [checked]
+- **In the archive or online**, a book usually appears only when the time has passed since its **last** entry. [reported] So one late entry keeps a whole book off the web, and an older entry in it must be requested at the office.
+- Newer entries, such as births after the war, are for the person and close family. [reported] Write in Czech.
 
 ## Names and places
 German surnames were fixed in 1787. Czech papers add -ová for women. Mikulov = Nikolsburg; Třebíč = Trebitsch; Brno = Brünn; Plzeň = Pilsen; Kolín = Kolin.

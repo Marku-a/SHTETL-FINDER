@@ -48,6 +48,7 @@ This plugin is designed for this setting. Do these once, at the start:
 - **Project instructions.** Offer the text in [references/project-instructions.md](references/project-instructions.md), filled in with the user's choices. Pasted into the project's settings, it gives every new thread the same rules.
 - **Split the work by question, not by website.** Good threads: one per branch or question, one for letters to archives, one for the booklet. Only the booklet thread edits the booklet. Start with one or two threads, because each uses the plan's allowance.
 - **Reaching the archives.** Cloud threads open only sites that their environment allows, and many archives also refuse automated access. Check early which of the first sites open, and tell the user at once exactly which to allow in the environment's network settings, and for which to connect a browser on their computer, where they sign in and pass human checks themselves. The `research` skill has the steps. A site that did not open was not searched: log it that way.
+- **Say this before the first search.** From the cloud, most genealogy sites refuse Claude, so most of the work goes through the user's own browser. Ask once, in one list: is their computer on and its browser connected, and are they signed in to JewishGen and FamilySearch? Both accounts are free, and they open them themselves. Add the main site of the country guide if it needs an account.
 
 ## 4. Choose the region guides
 The guides are in the `research` skill, under `references/regions/`:

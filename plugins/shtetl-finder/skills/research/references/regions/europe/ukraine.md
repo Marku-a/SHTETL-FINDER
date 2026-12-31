@@ -10,7 +10,7 @@ Ukraine is four different searches. Settle the region first.
 | Kiev, Podolia, Volhynia, Chernigov, Poltava, Kherson with Odessa, the south | Russia to 1917. **West Volhynia (Rovno, Lutsk, Kovel) was Polish 1921–1939** | Rabbi's registers in Russian and Hebrew, Julian dates. Polish between the wars in the west |
 | East Galicia: Lviv, Ternopil, Ivano-Frankivsk | Austria 1772–1918, Poland to 1939 | Column tables in German, later Polish |
 | North Bukovina: Chernivtsi | Austria to 1918, Romania to 1940 | German, then Romanian |
-| Transcarpathia: Uzhhorod, Mukachevo, Berehove | Hungary to 1919, Czechoslovakia to 1938–39, Hungary to 1944 | Hungarian; civil registration from 1895. See `hungary.md` |
+| Transcarpathia: Uzhhorod, Mukachevo, Berehove | Hungary to 1919, Czechoslovakia to 1938–39, Hungary to 1944 | Hungarian; civil registration from 1895. It has its own guide: `transcarpathia.md` |
 
 ## Records
 - Russian provinces: communities had to keep registers from 1835. Tax censuses (revision lists) to 1858, later family lists. The 1897 census survives only in part. [checked]

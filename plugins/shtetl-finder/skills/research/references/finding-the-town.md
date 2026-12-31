@@ -15,6 +15,16 @@ Write each one down exactly as it appears, with its source: passports and birth 
 ## Which country's archives
 When the town is known, look up who ruled it in each period, and open [regions/europe.md](regions/europe.md) for the guide of the country it is in **today**. The books usually stayed with the place, but not always: the Jewish books of East Galicia are partly in Warsaw.
 
+## Survivors: three towns, not one
+The town that a family remembers may be only a stop after 1945: a displaced persons' camp in Germany, a town in Lower Silesia, or one in the Czech borderlands. Signs of it: the family has no trace there before the war, the parents married or the eldest child was born there in 1945–1949, or the German inhabitants had just been driven out.
+
+Write the three towns separately, and search each one in its own sources:
+1. **After the war**: marriage and births at the registry office (closed, so family only), survivors' lists, the files of the Joint (JDC) and Arolsen, the local Jewish community.
+2. **Before the war**: the birthplace on the marriage or immigration paper, a gravestone or an identity card. Pages of Testimony that the survivor signed often name it, with the parents. This is the town whose archives hold the earlier generations.
+3. **The destination**: arrival list, citizenship file, telephone directory, gravestone with the father's name.
+
+Work from 3 to 1 to 2. Never search for grandparents in the archives of town 1.
+
 ## Before going on
 Note for the chosen town: names in every language used there, with Yiddish or Ladino and Hebrew; who ruled it in each period; the town where its Jewish births were registered; the state archive that holds the books, and which years survive. Keep the level: "strong hypothesis: the town is X" is a fine place to begin the next search.
 
